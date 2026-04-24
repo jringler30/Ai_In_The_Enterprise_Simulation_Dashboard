@@ -28,13 +28,54 @@ df_sales, df_market, df_inv = load_data()
 st.sidebar.title("Filters")
 
 all_rounds = sorted(df_sales["SIM_ROUND"].unique())
-selected_rounds = st.sidebar.multiselect("Simulation Round", all_rounds, default=all_rounds)
+st.sidebar.markdown("**Simulation Round**")
+col_a, col_b = st.sidebar.columns(2)
+if col_a.button("All", key="rounds_all"):
+    for r in all_rounds:
+        st.session_state[f"round_{r}"] = True
+if col_b.button("None", key="rounds_none"):
+    for r in all_rounds:
+        st.session_state[f"round_{r}"] = False
+selected_rounds = [
+    r for r in all_rounds
+    if st.sidebar.checkbox(f"Round {r}", value=True, key=f"round_{r}")
+]
+
+st.sidebar.divider()
 
 all_products = sorted(df_sales["MATERIAL_DESCRIPTION"].unique())
-selected_products = st.sidebar.multiselect("Product", all_products, default=all_products)
+st.sidebar.markdown("**Product**")
+col_c, col_d = st.sidebar.columns(2)
+if col_c.button("All", key="products_all"):
+    for p in all_products:
+        st.session_state[f"product_{p}"] = True
+if col_d.button("None", key="products_none"):
+    for p in all_products:
+        st.session_state[f"product_{p}"] = False
+selected_products = [
+    p for p in all_products
+    if st.sidebar.checkbox(p, value=True, key=f"product_{p}")
+]
+
+st.sidebar.divider()
 
 all_regions = sorted(df_sales["AREA"].unique())
-selected_regions = st.sidebar.multiselect("Region", all_regions, default=all_regions)
+st.sidebar.markdown("**Region**")
+col_e, col_f = st.sidebar.columns(2)
+if col_e.button("All", key="regions_all"):
+    for r in all_regions:
+        st.session_state[f"region_{r}"] = True
+if col_f.button("None", key="regions_none"):
+    for r in all_regions:
+        st.session_state[f"region_{r}"] = False
+selected_regions = [
+    r for r in all_regions
+    if st.sidebar.checkbox(r, value=True, key=f"region_{r}")
+]
+
+if not selected_rounds or not selected_products or not selected_regions:
+    st.warning("Please select at least one Round, Product, and Region.")
+    st.stop()
 
 # Apply filters
 sales = df_sales[
@@ -198,7 +239,6 @@ with tab2:
             color="MATERIAL_DESCRIPTION",
             title="Price vs. Quantity Sold",
             labels={"NET_PRICE": "Net Price (EUR)", "QUANTITY": "Units Sold", "MATERIAL_DESCRIPTION": "Product"},
-            trendline="ols",
         )
         st.plotly_chart(fig6, use_container_width=True)
 
