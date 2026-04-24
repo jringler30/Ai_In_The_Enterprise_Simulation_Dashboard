@@ -1,0 +1,1022 @@
+ID,ROW_ID,COMPANY_CODE,SALES_ORGANIZATION,SIM_ROUND,SIM_PERIOD,MATERIAL_DESCRIPTION,DISTRIBUTION_CHANNEL,AREA,QUANTITY,UNIT,AVERAGE_PRICE,NET_VALUE,CURRENCY
+.1~1,1,AA,Market,1,1,1kg Blueberry Muesli,12,North,25664,ST,5.22,134080.09,EUR
+.1~2,2,AA,Market,1,1,1kg Blueberry Muesli,12,South,23450,ST,5.22,122542.6,EUR
+.1~3,3,AA,Market,1,1,1kg Blueberry Muesli,12,West,38708,ST,5.18,200336.54,EUR
+.1~4,4,AA,Market,1,1,1kg Nut Muesli,12,North,73558,ST,4.59,338245.88,EUR
+.1~5,5,AA,Market,1,1,1kg Nut Muesli,12,South,55788,ST,4.59,256251.72,EUR
+.1~6,6,AA,Market,1,1,1kg Nut Muesli,12,West,28310,ST,4.58,129751.1,EUR
+.1~7,7,AA,Market,1,1,1kg Raisin Muesli,12,North,53238,ST,4.5,239017.76,EUR
+.1~8,8,AA,Market,1,1,1kg Raisin Muesli,12,South,60168,ST,4.38,263802.82,EUR
+.1~9,9,AA,Market,1,1,1kg Raisin Muesli,12,West,12885,ST,4.38,56436.3,EUR
+.1~10,10,AA,Market,1,1,1kg Strawberry Muesli,12,North,22163,ST,5.15,114120.37,EUR
+.1~11,11,AA,Market,1,1,1kg Strawberry Muesli,12,South,10852,ST,5.28,57310.19,EUR
+.1~12,12,AA,Market,1,1,1kg Strawberry Muesli,12,West,28154,ST,5.27,148371.58,EUR
+.1~13,13,AA,Market,1,1,500g Blueberry Muesli,12,North,14025,ST,4.22,59265.21,EUR
+.1~14,14,AA,Market,1,1,500g Blueberry Muesli,12,South,30470,ST,4.19,127848.86,EUR
+.1~15,15,AA,Market,1,1,500g Blueberry Muesli,12,West,37103,ST,4.21,156461.49,EUR
+.1~16,16,AA,Market,1,1,500g Nut Muesli,12,North,14240,ST,3.89,55443.45,EUR
+.1~17,17,AA,Market,1,1,500g Nut Muesli,12,South,18522,ST,3.89,72191.42,EUR
+.1~18,18,AA,Market,1,1,500g Nut Muesli,12,West,9423,ST,3.9,36749.7,EUR
+.1~19,19,AA,Market,1,1,500g Raisin Muesli,12,North,9323,ST,3.84,35817.02,EUR
+.1~20,20,AA,Market,1,1,500g Raisin Muesli,12,South,15227,ST,3.75,57207.33,EUR
+.1~21,21,AA,Market,1,1,500g Raisin Muesli,12,West,51458,ST,3.8,195594.92,EUR
+.1~22,22,AA,Market,1,1,500g Strawberry Muesli,12,North,34450,ST,4.28,147227.12,EUR
+.1~23,23,AA,Market,1,1,500g Strawberry Muesli,12,South,40183,ST,4.22,169318.97,EUR
+.1~24,24,AA,Market,1,1,500g Strawberry Muesli,12,West,49669,ST,4.21,209070.01,EUR
+.1~25,25,AA,Market,1,2,1kg Blueberry Muesli,12,North,32120,ST,5.26,169057.32,EUR
+.1~26,26,AA,Market,1,2,1kg Blueberry Muesli,12,South,18800,ST,5.26,98888.0,EUR
+.1~27,27,AA,Market,1,2,1kg Blueberry Muesli,12,West,27663,ST,5.26,145596.82,EUR
+.1~28,28,AA,Market,1,2,1kg Mixed Fruit Muesli,12,South,10368,ST,5.06,52462.08,EUR
+.1~29,29,AA,Market,1,2,1kg Mixed Fruit Muesli,12,West,3788,ST,5.06,19167.28,EUR
+.1~30,30,AA,Market,1,2,1kg Nut Muesli,12,North,56350,ST,4.84,271991.75,EUR
+.1~31,31,AA,Market,1,2,1kg Nut Muesli,12,South,36593,ST,4.68,170937.35,EUR
+.1~32,32,AA,Market,1,2,1kg Nut Muesli,12,West,23956,ST,4.63,111053.48,EUR
+.1~33,33,AA,Market,1,2,1kg Raisin Muesli,12,North,24050,ST,4.67,111479.46,EUR
+.1~34,34,AA,Market,1,2,1kg Raisin Muesli,12,South,34717,ST,4.59,158677.32,EUR
+.1~35,35,AA,Market,1,2,1kg Raisin Muesli,12,West,35973,ST,4.38,157561.74,EUR
+.1~36,36,AA,Market,1,2,1kg Strawberry Muesli,12,North,38845,ST,5.39,208994.09,EUR
+.1~37,37,AA,Market,1,2,1kg Strawberry Muesli,12,South,17673,ST,5.16,91130.07,EUR
+.1~38,38,AA,Market,1,2,1kg Strawberry Muesli,12,West,39257,ST,5.27,207184.66,EUR
+.1~39,39,AA,Market,1,2,500g Blueberry Muesli,12,North,29395,ST,4.22,124091.47,EUR
+.1~40,40,AA,Market,1,2,500g Blueberry Muesli,12,South,47505,ST,4.24,201815.13,EUR
+.1~41,41,AA,Market,1,2,500g Blueberry Muesli,12,West,17202,ST,4.22,72587.48,EUR
+.1~42,42,AA,Market,1,2,500g Mixed Fruit Muesli,12,South,17059,ST,4.13,70453.67,EUR
+.1~43,43,AA,Market,1,2,500g Mixed Fruit Muesli,12,West,4424,ST,4.13,18271.12,EUR
+.1~44,44,AA,Market,1,2,500g Nut Muesli,12,North,27954,ST,3.94,110282.6,EUR
+.1~45,45,AA,Market,1,2,500g Nut Muesli,12,South,9198,ST,4.07,37470.3,EUR
+.1~46,46,AA,Market,1,2,500g Nut Muesli,12,West,18692,ST,4.01,75002.1,EUR
+.1~47,47,AA,Market,1,2,500g Raisin Muesli,12,North,4374,ST,3.8,16621.2,EUR
+.1~48,48,AA,Market,1,2,500g Raisin Muesli,12,South,25781,ST,3.83,98812.07,EUR
+.1~49,49,AA,Market,1,2,500g Raisin Muesli,12,West,15597,ST,3.78,58956.66,EUR
+.1~50,50,AA,Market,1,2,500g Strawberry Muesli,12,North,24695,ST,4.25,105031.82,EUR
+.1~51,51,AA,Market,1,2,500g Strawberry Muesli,12,South,31442,ST,4.2,132159.18,EUR
+.1~52,52,AA,Market,1,2,500g Strawberry Muesli,12,West,59940,ST,4.23,253748.02,EUR
+.1~53,53,AA,Market,1,3,1kg Blueberry Muesli,12,North,54528,ST,5.25,286473.02,EUR
+.1~54,54,AA,Market,1,3,1kg Blueberry Muesli,12,South,15795,ST,5.19,81937.26,EUR
+.1~55,55,AA,Market,1,3,1kg Blueberry Muesli,12,West,36605,ST,5.23,191707.18,EUR
+.1~56,56,AA,Market,1,3,1kg Nut Muesli,12,North,14518,ST,4.7,68386.58,EUR
+.1~57,57,AA,Market,1,3,1kg Nut Muesli,12,South,52514,ST,4.73,248472.05,EUR
+.1~58,58,AA,Market,1,3,1kg Nut Muesli,12,West,11461,ST,4.83,55304.0,EUR
+.1~59,59,AA,Market,1,3,1kg Original Muesli,12,North,3950,ST,4.25,16787.5,EUR
+.1~60,60,AA,Market,1,3,1kg Raisin Muesli,12,North,34450,ST,4.57,156871.2,EUR
+.1~61,61,AA,Market,1,3,1kg Raisin Muesli,12,South,28089,ST,4.68,130398.0,EUR
+.1~62,62,AA,Market,1,3,1kg Raisin Muesli,12,West,15784,ST,4.97,78249.95,EUR
+.1~63,63,AA,Market,1,3,1kg Strawberry Muesli,12,North,16103,ST,5.52,88821.73,EUR
+.1~64,64,AA,Market,1,3,1kg Strawberry Muesli,12,South,25632,ST,5.19,133223.58,EUR
+.1~65,65,AA,Market,1,3,1kg Strawberry Muesli,12,West,32533,ST,5.45,176980.31,EUR
+.1~66,66,AA,Market,1,3,500g Blueberry Muesli,12,North,17775,ST,4.24,75503.39,EUR
+.1~67,67,AA,Market,1,3,500g Blueberry Muesli,12,South,61881,ST,4.36,268970.66,EUR
+.1~68,68,AA,Market,1,3,500g Blueberry Muesli,12,West,42942,ST,4.43,189354.33,EUR
+.1~69,69,AA,Market,1,3,500g Mixed Fruit Muesli,12,North,4779,ST,4.13,19737.27,EUR
+.1~70,70,AA,Market,1,3,500g Mixed Fruit Muesli,12,West,4729,ST,4.2,19861.8,EUR
+.1~71,71,AA,Market,1,3,500g Nut Muesli,12,North,10401,ST,3.9,40563.9,EUR
+.1~72,72,AA,Market,1,3,500g Nut Muesli,12,South,24801,ST,3.86,95576.6,EUR
+.1~73,73,AA,Market,1,3,500g Nut Muesli,12,West,20384,ST,3.88,79131.66,EUR
+.1~74,74,AA,Market,1,3,500g Original Muesli,12,North,10644,ST,4.0,42576.0,EUR
+.1~75,75,AA,Market,1,3,500g Raisin Muesli,12,North,30757,ST,3.72,113826.95,EUR
+.1~76,76,AA,Market,1,3,500g Raisin Muesli,12,South,19440,ST,3.78,73554.66,EUR
+.1~77,77,AA,Market,1,3,500g Raisin Muesli,12,West,32919,ST,3.97,130005.68,EUR
+.1~78,78,AA,Market,1,3,500g Strawberry Muesli,12,North,44762,ST,4.33,193213.38,EUR
+.1~79,79,AA,Market,1,3,500g Strawberry Muesli,12,South,19579,ST,4.11,80560.96,EUR
+.1~80,80,AA,Market,1,3,500g Strawberry Muesli,12,West,50871,ST,4.19,213238.71,EUR
+.1~81,81,AA,Market,1,4,1kg Blueberry Muesli,12,North,26219,ST,5.14,134964.98,EUR
+.1~82,82,AA,Market,1,4,1kg Blueberry Muesli,12,South,37757,ST,5.49,206385.31,EUR
+.1~83,83,AA,Market,1,4,1kg Blueberry Muesli,12,West,26436,ST,5.47,145624.88,EUR
+.1~84,84,AA,Market,1,4,1kg Mixed Fruit Muesli,12,North,15481,ST,5.0,77405.0,EUR
+.1~85,85,AA,Market,1,4,1kg Mixed Fruit Muesli,12,West,1844,ST,5.06,9330.64,EUR
+.1~86,86,AA,Market,1,4,1kg Nut Muesli,12,South,8280,ST,4.65,37577.61,EUR
+.1~87,87,AA,Market,1,4,1kg Nut Muesli,12,West,3384,ST,4.6,15720.65,EUR
+.1~88,88,AA,Market,1,4,1kg Original Muesli,12,North,12290,ST,4.3,52834.9,EUR
+.1~89,89,AA,Market,1,4,1kg Original Muesli,12,West,11818,ST,4.4,51999.2,EUR
+.1~90,90,AA,Market,1,4,1kg Raisin Muesli,12,North,28055,ST,4.64,130509.64,EUR
+.1~91,91,AA,Market,1,4,1kg Raisin Muesli,12,South,37083,ST,4.58,169864.5,EUR
+.1~92,92,AA,Market,1,4,1kg Raisin Muesli,12,West,15594,ST,5.05,78083.0,EUR
+.1~93,93,AA,Market,1,4,1kg Strawberry Muesli,12,North,75911,ST,5.08,385094.67,EUR
+.1~94,94,AA,Market,1,4,1kg Strawberry Muesli,12,South,36167,ST,5.15,185544.8,EUR
+.1~95,95,AA,Market,1,4,1kg Strawberry Muesli,12,West,36496,ST,5.13,186133.7,EUR
+.1~96,96,AA,Market,1,4,500g Blueberry Muesli,12,North,14243,ST,4.19,59758.13,EUR
+.1~97,97,AA,Market,1,4,500g Blueberry Muesli,12,South,40679,ST,4.18,170022.59,EUR
+.1~98,98,AA,Market,1,4,500g Blueberry Muesli,12,West,28270,ST,4.53,127447.74,EUR
+.1~99,99,AA,Market,1,4,500g Mixed Fruit Muesli,12,North,4795,ST,4.2,20139.0,EUR
+.1~100,100,AA,Market,1,4,500g Mixed Fruit Muesli,12,South,2710,ST,4.13,11192.3,EUR
+.1~101,101,AA,Market,1,4,500g Mixed Fruit Muesli,12,West,4972,ST,4.2,20882.4,EUR
+.1~102,102,AA,Market,1,4,500g Nut Muesli,12,North,29713,ST,3.86,114446.3,EUR
+.1~103,103,AA,Market,1,4,500g Nut Muesli,12,South,8544,ST,4.12,35194.05,EUR
+.1~104,104,AA,Market,1,4,500g Nut Muesli,12,West,18290,ST,4.2,76392.6,EUR
+.1~105,105,AA,Market,1,4,500g Original Muesli,12,South,9759,ST,3.7,36115.4,EUR
+.1~106,106,AA,Market,1,4,500g Raisin Muesli,12,North,5031,ST,4.0,20124.0,EUR
+.1~107,107,AA,Market,1,4,500g Raisin Muesli,12,South,19005,ST,3.97,75178.75,EUR
+.1~108,108,AA,Market,1,4,500g Raisin Muesli,12,West,30656,ST,3.82,117374.7,EUR
+.1~109,109,AA,Market,1,4,500g Strawberry Muesli,12,North,22170,ST,4.1,90929.27,EUR
+.1~110,110,AA,Market,1,4,500g Strawberry Muesli,12,South,24317,ST,4.16,101037.17,EUR
+.1~111,111,AA,Market,1,4,500g Strawberry Muesli,12,West,35740,ST,4.2,150098.96,EUR
+.1~112,112,AA,Market,2,5,1kg Blueberry Muesli,12,North,17053,ST,5.3,89140.82,EUR
+.1~113,113,AA,Market,2,5,1kg Blueberry Muesli,12,South,13632,ST,5.2,70664.22,EUR
+.1~114,114,AA,Market,2,5,1kg Blueberry Muesli,12,West,8892,ST,5.16,46262.82,EUR
+.1~115,115,AA,Market,2,5,1kg Mixed Fruit Muesli,12,South,519,ST,5.0,2595.0,EUR
+.1~116,116,AA,Market,2,5,1kg Nut Muesli,12,North,33422,ST,4.6,153451.74,EUR
+.1~117,117,AA,Market,2,5,1kg Nut Muesli,12,South,61219,ST,4.56,279139.1,EUR
+.1~118,118,AA,Market,2,5,1kg Nut Muesli,12,West,15679,ST,4.56,71390.3,EUR
+.1~119,119,AA,Market,2,5,1kg Original Muesli,12,North,166,ST,4.4,730.4,EUR
+.1~120,120,AA,Market,2,5,1kg Original Muesli,12,South,3776,ST,4.25,16048.0,EUR
+.1~121,121,AA,Market,2,5,1kg Raisin Muesli,12,North,19962,ST,4.63,92958.67,EUR
+.1~122,122,AA,Market,2,5,1kg Raisin Muesli,12,South,17855,ST,5.15,93492.35,EUR
+.1~123,123,AA,Market,2,5,1kg Raisin Muesli,12,West,27780,ST,4.62,129980.32,EUR
+.1~124,124,AA,Market,2,5,1kg Strawberry Muesli,12,North,17821,ST,5.36,95611.37,EUR
+.1~125,125,AA,Market,2,5,1kg Strawberry Muesli,12,South,4923,ST,5.25,25734.1,EUR
+.1~126,126,AA,Market,2,5,1kg Strawberry Muesli,12,West,3636,ST,5.27,19161.72,EUR
+.1~127,127,AA,Market,2,5,500g Blueberry Muesli,12,North,20572,ST,4.46,90250.15,EUR
+.1~128,128,AA,Market,2,5,500g Blueberry Muesli,12,South,54809,ST,4.3,235664.64,EUR
+.1~129,129,AA,Market,2,5,500g Blueberry Muesli,12,West,31440,ST,4.2,132453.18,EUR
+.1~130,130,AA,Market,2,5,500g Mixed Fruit Muesli,12,North,4867,ST,4.13,20100.71,EUR
+.1~131,131,AA,Market,2,5,500g Mixed Fruit Muesli,12,South,13185,ST,4.05,53757.61,EUR
+.1~132,132,AA,Market,2,5,500g Nut Muesli,12,North,42651,ST,3.8,160688.9,EUR
+.1~133,133,AA,Market,2,5,500g Nut Muesli,12,South,24366,ST,3.78,92039.2,EUR
+.1~134,134,AA,Market,2,5,500g Nut Muesli,12,West,31166,ST,3.88,120296.65,EUR
+.1~135,135,AA,Market,2,5,500g Original Muesli,12,North,14541,ST,3.66,53341.9,EUR
+.1~136,136,AA,Market,2,5,500g Original Muesli,12,West,4355,ST,4.0,17420.0,EUR
+.1~137,137,AA,Market,2,5,500g Raisin Muesli,12,North,19942,ST,3.85,76728.7,EUR
+.1~138,138,AA,Market,2,5,500g Raisin Muesli,12,South,29169,ST,3.74,108897.32,EUR
+.1~139,139,AA,Market,2,5,500g Raisin Muesli,12,West,30724,ST,3.7,113678.43,EUR
+.1~140,140,AA,Market,2,5,500g Strawberry Muesli,12,North,12549,ST,4.0,49951.16,EUR
+.1~141,141,AA,Market,2,5,500g Strawberry Muesli,12,South,8065,ST,4.27,34440.2,EUR
+.1~142,142,AA,Market,2,5,500g Strawberry Muesli,12,West,38967,ST,4.11,159486.8,EUR
+.1~143,143,AA,Market,2,6,1kg Blueberry Muesli,12,North,43442,ST,5.17,224009.87,EUR
+.1~144,144,AA,Market,2,6,1kg Blueberry Muesli,12,South,20573,ST,5.06,103639.28,EUR
+.1~145,145,AA,Market,2,6,1kg Blueberry Muesli,12,West,10661,ST,5.21,55543.81,EUR
+.1~146,146,AA,Market,2,6,1kg Nut Muesli,12,North,8189,ST,4.63,37754.37,EUR
+.1~147,147,AA,Market,2,6,1kg Nut Muesli,12,South,23833,ST,4.61,109870.13,EUR
+.1~148,148,AA,Market,2,6,1kg Nut Muesli,12,West,2946,ST,4.55,13326.0,EUR
+.1~149,149,AA,Market,2,6,1kg Original Muesli,12,South,9395,ST,4.35,40868.25,EUR
+.1~150,150,AA,Market,2,6,1kg Original Muesli,12,West,6605,ST,4.35,28731.75,EUR
+.1~151,151,AA,Market,2,6,1kg Raisin Muesli,12,North,10656,ST,3.95,42091.2,EUR
+.1~152,152,AA,Market,2,6,1kg Raisin Muesli,12,South,16000,ST,4.3,68800.0,EUR
+.1~153,153,AA,Market,2,6,1kg Raisin Muesli,12,West,317,ST,4.5,1426.5,EUR
+.1~154,154,AA,Market,2,6,1kg Strawberry Muesli,12,North,40954,ST,5.07,207135.3,EUR
+.1~155,155,AA,Market,2,6,1kg Strawberry Muesli,12,South,39656,ST,5.09,202002.02,EUR
+.1~156,156,AA,Market,2,6,500g Blueberry Muesli,12,North,3009,ST,4.0,12036.0,EUR
+.1~157,157,AA,Market,2,6,500g Blueberry Muesli,12,South,26763,ST,4.7,126233.28,EUR
+.1~158,158,AA,Market,2,6,500g Blueberry Muesli,12,West,5958,ST,4.61,27890.41,EUR
+.1~159,159,AA,Market,2,6,500g Mixed Fruit Muesli,12,South,5305,ST,4.09,21563.33,EUR
+.1~160,160,AA,Market,2,6,500g Mixed Fruit Muesli,12,West,5332,ST,4.05,21594.6,EUR
+.1~161,161,AA,Market,2,6,500g Nut Muesli,12,North,5713,ST,3.0,17139.0,EUR
+.1~162,162,AA,Market,2,6,500g Nut Muesli,12,South,25501,ST,3.54,76863.8,EUR
+.1~163,163,AA,Market,2,6,500g Nut Muesli,12,West,38099,ST,2.59,95755.47,EUR
+.1~164,164,AA,Market,2,6,500g Original Muesli,12,North,2644,ST,3.8,9918.8,EUR
+.1~165,165,AA,Market,2,6,500g Original Muesli,12,South,10667,ST,3.73,39823.78,EUR
+.1~166,166,AA,Market,2,6,500g Original Muesli,12,West,5264,ST,3.77,19845.28,EUR
+.1~167,167,AA,Market,2,6,500g Raisin Muesli,12,North,32732,ST,3.74,122244.65,EUR
+.1~168,168,AA,Market,2,6,500g Raisin Muesli,12,South,26350,ST,3.78,99953.59,EUR
+.1~169,169,AA,Market,2,6,500g Raisin Muesli,12,West,43596,ST,3.65,158861.43,EUR
+.1~170,170,AA,Market,2,6,500g Strawberry Muesli,12,North,4173,ST,4.0,16692.0,EUR
+.1~171,171,AA,Market,2,6,500g Strawberry Muesli,12,West,36372,ST,4.03,146452.71,EUR
+.1~172,172,AA,Market,2,7,1kg Blueberry Muesli,12,North,4181,ST,4.96,20737.76,EUR
+.1~173,173,AA,Market,2,7,1kg Blueberry Muesli,12,South,26210,ST,4.96,130001.6,EUR
+.1~174,174,AA,Market,2,7,1kg Blueberry Muesli,12,West,1611,ST,5.08,7991.04,EUR
+.1~175,175,AA,Market,2,7,1kg Mixed Fruit Muesli,12,North,6773,ST,5.06,34271.38,EUR
+.1~176,176,AA,Market,2,7,1kg Mixed Fruit Muesli,12,South,7886,ST,5.06,39903.16,EUR
+.1~177,177,AA,Market,2,7,1kg Mixed Fruit Muesli,12,West,1341,ST,5.06,6785.46,EUR
+.1~178,178,AA,Market,2,7,1kg Nut Muesli,12,South,15045,ST,4.5,67702.5,EUR
+.1~179,179,AA,Market,2,7,1kg Nut Muesli,12,West,955,ST,4.5,4297.5,EUR
+.1~180,180,AA,Market,2,7,1kg Raisin Muesli,12,North,21344,ST,4.09,86606.72,EUR
+.1~181,181,AA,Market,2,7,1kg Raisin Muesli,12,South,16000,ST,4.27,67782.08,EUR
+.1~182,182,AA,Market,2,7,1kg Strawberry Muesli,12,North,5334,ST,5.23,27207.4,EUR
+.1~183,183,AA,Market,2,7,1kg Strawberry Muesli,12,South,10676,ST,5.1,54447.6,EUR
+.1~184,184,AA,Market,2,7,1kg Strawberry Muesli,12,West,10,ST,4.9,49.0,EUR
+.1~185,185,AA,Market,2,7,500g Blueberry Muesli,12,North,20683,ST,4.3,89176.8,EUR
+.1~186,186,AA,Market,2,7,500g Blueberry Muesli,12,South,16038,ST,4.47,71745.8,EUR
+.1~187,187,AA,Market,2,7,500g Blueberry Muesli,12,West,27685,ST,4.17,115023.46,EUR
+.1~188,188,AA,Market,2,7,500g Mixed Fruit Muesli,12,North,1643,ST,4.05,6654.15,EUR
+.1~189,189,AA,Market,2,7,500g Mixed Fruit Muesli,12,South,4696,ST,4.05,19018.8,EUR
+.1~190,190,AA,Market,2,7,500g Mixed Fruit Muesli,12,West,1504,ST,4.1,6166.4,EUR
+.1~191,191,AA,Market,2,7,500g Nut Muesli,12,North,9091,ST,4.45,39490.8,EUR
+.1~192,192,AA,Market,2,7,500g Nut Muesli,12,South,5252,ST,3.9,20482.8,EUR
+.1~193,193,AA,Market,2,7,500g Nut Muesli,12,West,33353,ST,3.75,125775.2,EUR
+.1~194,194,AA,Market,2,7,500g Original Muesli,12,North,11245,ST,3.38,37731.3,EUR
+.1~195,195,AA,Market,2,7,500g Original Muesli,12,South,13488,ST,3.77,50849.76,EUR
+.1~196,196,AA,Market,2,7,500g Raisin Muesli,12,North,9361,ST,3.79,35478.19,EUR
+.1~197,197,AA,Market,2,7,500g Raisin Muesli,12,South,1132,ST,3.79,4290.28,EUR
+.1~198,198,AA,Market,2,7,500g Raisin Muesli,12,West,24612,ST,3.89,95555.43,EUR
+.1~199,199,AA,Market,2,7,500g Strawberry Muesli,12,North,22590,ST,4.23,95221.96,EUR
+.1~200,200,AA,Market,2,7,500g Strawberry Muesli,12,South,25446,ST,4.51,114809.3,EUR
+.1~201,201,AA,Market,2,7,500g Strawberry Muesli,12,West,15481,ST,4.46,68426.79,EUR
+.1~202,202,AA,Market,2,8,1kg Blueberry Muesli,12,North,6773,ST,5.26,35625.98,EUR
+.1~203,203,AA,Market,2,8,1kg Blueberry Muesli,12,South,29186,ST,5.21,152292.28,EUR
+.1~204,204,AA,Market,2,8,1kg Nut Muesli,12,North,23794,ST,4.53,107853.8,EUR
+.1~205,205,AA,Market,2,8,1kg Nut Muesli,12,South,8135,ST,4.6,37421.0,EUR
+.1~206,206,AA,Market,2,8,1kg Strawberry Muesli,12,North,10860,ST,5.29,57513.58,EUR
+.1~207,207,AA,Market,2,8,1kg Strawberry Muesli,12,West,8607,ST,5.2,44756.4,EUR
+.1~208,208,AA,Market,2,8,500g Blueberry Muesli,12,North,7817,ST,4.32,33764.25,EUR
+.1~209,209,AA,Market,2,8,500g Blueberry Muesli,12,South,22518,ST,4.23,95240.07,EUR
+.1~210,210,AA,Market,2,8,500g Blueberry Muesli,12,West,25871,ST,4.29,111719.89,EUR
+.1~211,211,AA,Market,2,8,500g Mixed Fruit Muesli,12,South,48107,ST,3.87,184461.25,EUR
+.1~212,212,AA,Market,2,8,500g Mixed Fruit Muesli,12,West,15893,ST,3.75,59598.75,EUR
+.1~213,213,AA,Market,2,8,500g Nut Muesli,12,North,37329,ST,4.05,145400.3,EUR
+.1~214,214,AA,Market,2,8,500g Nut Muesli,12,South,19280,ST,4.03,76338.1,EUR
+.1~215,215,AA,Market,2,8,500g Nut Muesli,12,West,18697,ST,3.78,70711.9,EUR
+.1~216,216,AA,Market,2,8,500g Original Muesli,12,North,474,ST,3.7,1753.8,EUR
+.1~217,217,AA,Market,2,8,500g Original Muesli,12,South,16182,ST,3.25,50835.98,EUR
+.1~218,218,AA,Market,2,8,500g Original Muesli,12,West,18216,ST,3.0,54648.0,EUR
+.1~219,219,AA,Market,2,8,500g Raisin Muesli,12,North,15954,ST,3.73,59372.22,EUR
+.1~220,220,AA,Market,2,8,500g Raisin Muesli,12,South,11392,ST,3.83,44094.1,EUR
+.1~221,221,AA,Market,2,8,500g Raisin Muesli,12,West,50210,ST,3.73,187583.66,EUR
+.1~222,222,AA,Market,2,8,500g Strawberry Muesli,12,North,50586,ST,4.2,211159.32,EUR
+.1~223,223,AA,Market,2,8,500g Strawberry Muesli,12,South,17552,ST,4.06,71086.45,EUR
+.1~224,224,AA,Market,2,8,500g Strawberry Muesli,12,West,10246,ST,4.11,41948.33,EUR
+.1~225,225,AA,Market,3,9,1kg Blueberry Muesli,12,North,50979,ST,5.2,265164.62,EUR
+.1~226,226,AA,Market,3,9,1kg Blueberry Muesli,12,South,19350,ST,5.12,99125.0,EUR
+.1~227,227,AA,Market,3,9,1kg Blueberry Muesli,12,West,35598,ST,5.13,182583.32,EUR
+.1~228,228,AA,Market,3,9,1kg Nut Muesli,12,North,31856,ST,4.8,153786.5,EUR
+.1~229,229,AA,Market,3,9,1kg Nut Muesli,12,South,48201,ST,4.83,232075.7,EUR
+.1~230,230,AA,Market,3,9,1kg Nut Muesli,12,West,14,ST,4.5,63.0,EUR
+.1~231,231,AA,Market,3,9,1kg Raisin Muesli,12,North,25883,ST,4.43,114067.06,EUR
+.1~232,232,AA,Market,3,9,1kg Raisin Muesli,12,South,36378,ST,4.23,153436.09,EUR
+.1~233,233,AA,Market,3,9,1kg Raisin Muesli,12,West,33739,ST,4.23,141776.85,EUR
+.1~234,234,AA,Market,3,9,1kg Strawberry Muesli,12,North,29708,ST,5.36,158941.33,EUR
+.1~235,235,AA,Market,3,9,1kg Strawberry Muesli,12,South,28661,ST,5.19,149014.78,EUR
+.1~236,236,AA,Market,3,9,1kg Strawberry Muesli,12,West,16821,ST,4.95,82669.2,EUR
+.1~237,237,AA,Market,3,9,500g Blueberry Muesli,12,South,15414,ST,4.22,62992.2,EUR
+.1~238,238,AA,Market,3,9,500g Blueberry Muesli,12,West,1933,ST,4.0,7732.0,EUR
+.1~239,239,AA,Market,3,9,500g Nut Muesli,12,North,25830,ST,3.62,93428.6,EUR
+.1~240,240,AA,Market,3,9,500g Nut Muesli,12,South,748,ST,3.5,2618.0,EUR
+.1~241,241,AA,Market,3,9,500g Nut Muesli,12,West,28586,ST,3.63,103897.0,EUR
+.1~242,242,AA,Market,3,9,500g Original Muesli,12,North,7174,ST,3.0,21522.0,EUR
+.1~243,243,AA,Market,3,9,500g Original Muesli,12,South,24102,ST,3.2,77061.0,EUR
+.1~244,244,AA,Market,3,9,500g Raisin Muesli,12,South,1445,ST,4.0,5780.0,EUR
+.1~245,245,AA,Market,3,9,500g Strawberry Muesli,12,North,56,ST,4.0,224.0,EUR
+.1~246,246,AA,Market,3,9,500g Strawberry Muesli,12,South,1345,ST,4.05,5447.25,EUR
+.1~247,247,AA,Market,3,9,500g Strawberry Muesli,12,West,754,ST,3.9,2940.6,EUR
+.1~248,248,AA,Market,3,10,1kg Blueberry Muesli,12,North,45250,ST,5.08,229796.4,EUR
+.1~249,249,AA,Market,3,10,1kg Blueberry Muesli,12,South,20359,ST,5.02,102243.2,EUR
+.1~250,250,AA,Market,3,10,1kg Mixed Fruit Muesli,12,North,16000,ST,4.9,78400.0,EUR
+.1~251,251,AA,Market,3,10,1kg Nut Muesli,12,South,42666,ST,4.61,196690.26,EUR
+.1~252,252,AA,Market,3,10,1kg Raisin Muesli,12,South,16000,ST,5.19,83103.0,EUR
+.1~253,253,AA,Market,3,10,1kg Strawberry Muesli,12,North,21840,ST,5.45,119487.78,EUR
+.1~254,254,AA,Market,3,10,1kg Strawberry Muesli,12,South,34426,ST,5.06,174145.82,EUR
+.1~255,255,AA,Market,3,10,1kg Strawberry Muesli,12,West,6387,ST,5.1,32339.1,EUR
+.1~256,256,AA,Market,3,10,500g Blueberry Muesli,12,North,19949,ST,4.15,83131.96,EUR
+.1~257,257,AA,Market,3,10,500g Blueberry Muesli,12,South,18319,ST,4.05,74362.06,EUR
+.1~258,258,AA,Market,3,10,500g Blueberry Muesli,12,West,56732,ST,4.16,236323.64,EUR
+.1~259,259,AA,Market,3,10,500g Mixed Fruit Muesli,12,North,16718,ST,4.11,68885.68,EUR
+.1~260,260,AA,Market,3,10,500g Mixed Fruit Muesli,12,South,4604,ST,4.13,19014.52,EUR
+.1~261,261,AA,Market,3,10,500g Mixed Fruit Muesli,12,West,9098,ST,4.1,37301.8,EUR
+.1~262,262,AA,Market,3,10,500g Nut Muesli,12,North,26402,ST,3.72,99291.04,EUR
+.1~263,263,AA,Market,3,10,500g Nut Muesli,12,South,34930,ST,3.61,126262.2,EUR
+.1~264,264,AA,Market,3,10,500g Nut Muesli,12,West,37556,ST,3.87,145752.86,EUR
+.1~265,265,AA,Market,3,10,500g Original Muesli,12,South,9025,ST,4.0,36100.0,EUR
+.1~266,266,AA,Market,3,10,500g Raisin Muesli,12,North,2042,ST,3.49,7126.58,EUR
+.1~267,267,AA,Market,3,10,500g Raisin Muesli,12,South,17064,ST,3.67,62659.77,EUR
+.1~268,268,AA,Market,3,10,500g Raisin Muesli,12,West,14703,ST,3.73,55030.56,EUR
+.1~269,269,AA,Market,3,10,500g Strawberry Muesli,12,North,22913,ST,4.55,102372.02,EUR
+.1~270,270,AA,Market,3,10,500g Strawberry Muesli,12,West,3346,ST,4.8,16060.8,EUR
+.1~271,271,AA,Market,3,11,1kg Blueberry Muesli,12,North,26673,ST,5.34,142602.52,EUR
+.1~272,272,AA,Market,3,11,1kg Blueberry Muesli,12,South,50967,ST,5.29,270086.7,EUR
+.1~273,273,AA,Market,3,11,1kg Blueberry Muesli,12,West,2865,ST,5.26,15069.9,EUR
+.1~274,274,AA,Market,3,11,1kg Nut Muesli,12,North,25256,ST,4.61,116538.16,EUR
+.1~275,275,AA,Market,3,11,1kg Nut Muesli,12,South,27356,ST,4.79,130646.02,EUR
+.1~276,276,AA,Market,3,11,1kg Nut Muesli,12,West,6052,ST,4.87,29976.86,EUR
+.1~277,277,AA,Market,3,11,1kg Raisin Muesli,12,North,27272,ST,4.61,126440.0,EUR
+.1~278,278,AA,Market,3,11,1kg Raisin Muesli,12,South,20728,ST,5.0,103640.0,EUR
+.1~279,279,AA,Market,3,11,1kg Strawberry Muesli,12,North,2694,ST,5.6,15086.4,EUR
+.1~280,280,AA,Market,3,11,500g Blueberry Muesli,12,North,4906,ST,4.1,20114.6,EUR
+.1~281,281,AA,Market,3,11,500g Blueberry Muesli,12,South,29448,ST,4.34,128358.59,EUR
+.1~282,282,AA,Market,3,11,500g Blueberry Muesli,12,West,12076,ST,4.1,49511.6,EUR
+.1~283,283,AA,Market,3,11,500g Nut Muesli,12,North,13895,ST,3.9,54190.5,EUR
+.1~284,284,AA,Market,3,11,500g Nut Muesli,12,South,7539,ST,3.7,27894.3,EUR
+.1~285,285,AA,Market,3,11,500g Nut Muesli,12,West,48696,ST,3.82,186049.0,EUR
+.1~286,286,AA,Market,3,11,500g Original Muesli,12,South,12880,ST,3.33,40860.0,EUR
+.1~287,287,AA,Market,3,11,500g Raisin Muesli,12,North,4447,ST,3.7,16453.9,EUR
+.1~288,288,AA,Market,3,11,500g Raisin Muesli,12,South,16000,ST,3.8,60800.0,EUR
+.1~289,289,AA,Market,3,11,500g Raisin Muesli,12,West,10652,ST,3.7,39412.4,EUR
+.1~290,290,AA,Market,3,11,500g Strawberry Muesli,12,North,17980,ST,4.07,73140.4,EUR
+.1~291,291,AA,Market,3,11,500g Strawberry Muesli,12,South,11409,ST,4.41,50764.25,EUR
+.1~292,292,AA,Market,3,11,500g Strawberry Muesli,12,West,40460,ST,4.05,163751.1,EUR
+.1~293,293,AA,Market,3,12,1kg Blueberry Muesli,12,North,6283,ST,5.35,33614.05,EUR
+.1~294,294,AA,Market,3,12,1kg Blueberry Muesli,12,South,25713,ST,5.29,136124.55,EUR
+.1~295,295,AA,Market,3,12,1kg Nut Muesli,12,North,10670,ST,4.61,49188.7,EUR
+.1~296,296,AA,Market,3,12,1kg Nut Muesli,12,South,41907,ST,4.7,197517.43,EUR
+.1~297,297,AA,Market,3,12,1kg Nut Muesli,12,West,719,ST,4.75,3415.25,EUR
+.1~298,298,AA,Market,3,12,1kg Raisin Muesli,12,North,16348,ST,4.75,77653.0,EUR
+.1~299,299,AA,Market,3,12,1kg Raisin Muesli,12,South,15652,ST,4.75,74347.0,EUR
+.1~300,300,AA,Market,3,12,500g Blueberry Muesli,12,North,20391,ST,4.85,98255.45,EUR
+.1~301,301,AA,Market,3,12,500g Blueberry Muesli,12,South,49632,ST,4.31,213608.12,EUR
+.1~302,302,AA,Market,3,12,500g Blueberry Muesli,12,West,39738,ST,4.49,177219.15,EUR
+.1~303,303,AA,Market,3,12,500g Mixed Fruit Muesli,12,South,9794,ST,4.13,40449.22,EUR
+.1~304,304,AA,Market,3,12,500g Mixed Fruit Muesli,12,West,4280,ST,4.13,17676.4,EUR
+.1~305,305,AA,Market,3,12,500g Nut Muesli,12,North,11208,ST,4.56,51207.8,EUR
+.1~306,306,AA,Market,3,12,500g Nut Muesli,12,South,14815,ST,4.18,61534.3,EUR
+.1~307,307,AA,Market,3,12,500g Nut Muesli,12,West,13296,ST,4.2,55443.45,EUR
+.1~308,308,AA,Market,3,12,500g Original Muesli,12,West,5075,ST,3.8,19285.0,EUR
+.1~309,309,AA,Market,3,12,500g Raisin Muesli,12,West,28068,ST,3.91,109120.5,EUR
+.1~310,310,AA,Market,3,12,500g Strawberry Muesli,12,North,48301,ST,4.12,197656.3,EUR
+.1~311,311,AA,Market,3,12,500g Strawberry Muesli,12,South,27562,ST,4.43,121929.3,EUR
+.1~312,312,AA,Market,3,12,500g Strawberry Muesli,12,West,47302,ST,4.11,194304.5,EUR
+.1~313,313,AA,Market,4,13,1kg Blueberry Muesli,12,North,5082,ST,5.23,26427.0,EUR
+.1~314,314,AA,Market,4,13,1kg Blueberry Muesli,12,South,10922,ST,5.2,56794.4,EUR
+.1~315,315,AA,Market,4,13,1kg Nut Muesli,12,North,8057,ST,4.87,39218.35,EUR
+.1~316,316,AA,Market,4,13,1kg Nut Muesli,12,South,50639,ST,4.58,231622.12,EUR
+.1~317,317,AA,Market,4,13,1kg Original Muesli,12,South,14645,ST,4.35,63705.75,EUR
+.1~318,318,AA,Market,4,13,1kg Raisin Muesli,12,North,2008,ST,4.3,8634.4,EUR
+.1~319,319,AA,Market,4,13,1kg Raisin Muesli,12,South,12900,ST,4.3,55470.0,EUR
+.1~320,320,AA,Market,4,13,1kg Raisin Muesli,12,West,1092,ST,4.3,4695.6,EUR
+.1~321,321,AA,Market,4,13,1kg Strawberry Muesli,12,North,3588,ST,5.2,18657.6,EUR
+.1~322,322,AA,Market,4,13,1kg Strawberry Muesli,12,South,12412,ST,5.2,64542.4,EUR
+.1~323,323,AA,Market,4,13,500g Blueberry Muesli,12,North,5121,ST,4.33,22292.79,EUR
+.1~324,324,AA,Market,4,13,500g Blueberry Muesli,12,South,23786,ST,4.16,99205.43,EUR
+.1~325,325,AA,Market,4,13,500g Blueberry Muesli,12,West,4531,ST,4.27,19347.37,EUR
+.1~326,326,AA,Market,4,13,500g Mixed Fruit Muesli,12,North,12175,ST,4.35,52876.8,EUR
+.1~327,327,AA,Market,4,13,500g Mixed Fruit Muesli,12,South,13847,ST,4.08,56313.43,EUR
+.1~328,328,AA,Market,4,13,500g Mixed Fruit Muesli,12,West,15992,ST,4.13,66046.96,EUR
+.1~329,329,AA,Market,4,13,500g Nut Muesli,12,North,13826,ST,4.06,55869.36,EUR
+.1~330,330,AA,Market,4,13,500g Nut Muesli,12,South,12508,ST,4.5,56286.0,EUR
+.1~331,331,AA,Market,4,13,500g Nut Muesli,12,West,51054,ST,3.72,189638.7,EUR
+.1~332,332,AA,Market,4,13,500g Original Muesli,12,North,32762,ST,3.42,109763.36,EUR
+.1~333,333,AA,Market,4,13,500g Original Muesli,12,South,26141,ST,3.8,99099.25,EUR
+.1~334,334,AA,Market,4,13,500g Original Muesli,12,West,14264,ST,3.0,42792.0,EUR
+.1~335,335,AA,Market,4,13,500g Raisin Muesli,12,North,28800,ST,4.02,113147.0,EUR
+.1~336,336,AA,Market,4,13,500g Raisin Muesli,12,South,7705,ST,4.7,36213.5,EUR
+.1~337,337,AA,Market,4,13,500g Raisin Muesli,12,West,35652,ST,4.25,149914.79,EUR
+.1~338,338,AA,Market,4,13,500g Strawberry Muesli,12,North,22064,ST,4.2,92794.13,EUR
+.1~339,339,AA,Market,4,13,500g Strawberry Muesli,12,South,23793,ST,4.23,100866.67,EUR
+.1~340,340,AA,Market,4,13,500g Strawberry Muesli,12,West,6792,ST,4.18,28611.42,EUR
+.1~341,341,AA,Market,4,14,1kg Blueberry Muesli,12,North,19784,ST,5.05,99764.2,EUR
+.1~342,342,AA,Market,4,14,1kg Blueberry Muesli,12,South,39206,ST,5.22,204906.52,EUR
+.1~343,343,AA,Market,4,14,1kg Blueberry Muesli,12,West,1707,ST,5.36,9149.52,EUR
+.1~344,344,AA,Market,4,14,1kg Mixed Fruit Muesli,12,North,17337,ST,5.2,90152.4,EUR
+.1~345,345,AA,Market,4,14,1kg Mixed Fruit Muesli,12,South,14663,ST,5.11,74944.06,EUR
+.1~346,346,AA,Market,4,14,1kg Nut Muesli,12,North,14917,ST,4.79,70964.0,EUR
+.1~347,347,AA,Market,4,14,1kg Nut Muesli,12,South,22411,ST,5.0,112055.0,EUR
+.1~348,348,AA,Market,4,14,1kg Original Muesli,12,North,13803,ST,4.3,59352.9,EUR
+.1~349,349,AA,Market,4,14,1kg Original Muesli,12,West,3534,ST,4.65,16144.7,EUR
+.1~350,350,AA,Market,4,14,1kg Strawberry Muesli,12,North,10638,ST,5.6,59572.8,EUR
+.1~351,351,AA,Market,4,14,1kg Strawberry Muesli,12,South,19978,ST,5.15,103029.44,EUR
+.1~352,352,AA,Market,4,14,1kg Strawberry Muesli,12,West,5421,ST,5.33,28384.98,EUR
+.1~353,353,AA,Market,4,14,500g Blueberry Muesli,12,North,9433,ST,4.16,39199.37,EUR
+.1~354,354,AA,Market,4,14,500g Blueberry Muesli,12,South,26867,ST,4.58,119915.9,EUR
+.1~355,355,AA,Market,4,14,500g Blueberry Muesli,12,West,45365,ST,4.24,192117.73,EUR
+.1~356,356,AA,Market,4,14,500g Mixed Fruit Muesli,12,North,3976,ST,4.5,17892.0,EUR
+.1~357,357,AA,Market,4,14,500g Mixed Fruit Muesli,12,South,21508,ST,4.42,96150.15,EUR
+.1~358,358,AA,Market,4,14,500g Nut Muesli,12,North,28286,ST,3.89,108903.21,EUR
+.1~359,359,AA,Market,4,14,500g Nut Muesli,12,West,21935,ST,4.07,88615.17,EUR
+.1~360,360,AA,Market,4,14,500g Original Muesli,12,South,22525,ST,3.39,76656.17,EUR
+.1~361,361,AA,Market,4,14,500g Original Muesli,12,West,10340,ST,3.7,38258.0,EUR
+.1~362,362,AA,Market,4,14,500g Raisin Muesli,12,North,18812,ST,4.23,77745.98,EUR
+.1~363,363,AA,Market,4,14,500g Raisin Muesli,12,South,23457,ST,4.7,109902.7,EUR
+.1~364,364,AA,Market,4,14,500g Raisin Muesli,12,West,8665,ST,4.5,38992.5,EUR
+.1~365,365,AA,Market,4,14,500g Strawberry Muesli,12,North,11977,ST,3.99,47391.8,EUR
+.1~366,366,AA,Market,4,14,500g Strawberry Muesli,12,South,8782,ST,4.19,36796.58,EUR
+.1~367,367,AA,Market,4,14,500g Strawberry Muesli,12,West,26166,ST,3.94,103459.12,EUR
+.1~368,368,AA,Market,4,15,1kg Blueberry Muesli,12,North,12218,ST,5.26,64266.68,EUR
+.1~369,369,AA,Market,4,15,1kg Blueberry Muesli,12,South,7073,ST,5.31,37533.08,EUR
+.1~370,370,AA,Market,4,15,1kg Mixed Fruit Muesli,12,South,15913,ST,5.06,80519.78,EUR
+.1~371,371,AA,Market,4,15,1kg Nut Muesli,12,South,4269,ST,4.66,19893.54,EUR
+.1~372,372,AA,Market,4,15,1kg Nut Muesli,12,West,1081,ST,4.66,5037.46,EUR
+.1~373,373,AA,Market,4,15,1kg Original Muesli,12,North,16000,ST,4.25,68000.0,EUR
+.1~374,374,AA,Market,4,15,1kg Original Muesli,12,West,18,ST,5.3,95.4,EUR
+.1~375,375,AA,Market,4,15,1kg Raisin Muesli,12,North,21598,ST,4.85,105162.2,EUR
+.1~376,376,AA,Market,4,15,1kg Raisin Muesli,12,South,58191,ST,4.59,266312.3,EUR
+.1~377,377,AA,Market,4,15,1kg Raisin Muesli,12,West,16107,ST,4.87,78373.0,EUR
+.1~378,378,AA,Market,4,15,1kg Strawberry Muesli,12,North,44402,ST,5.05,224218.44,EUR
+.1~379,379,AA,Market,4,15,1kg Strawberry Muesli,12,South,26432,ST,5.01,132469.1,EUR
+.1~380,380,AA,Market,4,15,1kg Strawberry Muesli,12,West,10443,ST,4.99,52225.48,EUR
+.1~381,381,AA,Market,4,15,500g Blueberry Muesli,12,North,13685,ST,3.35,42479.85,EUR
+.1~382,382,AA,Market,4,15,500g Blueberry Muesli,12,South,45540,ST,3.99,181639.85,EUR
+.1~383,383,AA,Market,4,15,500g Blueberry Muesli,12,West,22039,ST,4.24,92997.4,EUR
+.1~384,384,AA,Market,4,15,500g Mixed Fruit Muesli,12,North,2160,ST,4.13,8920.8,EUR
+.1~385,385,AA,Market,4,15,500g Mixed Fruit Muesli,12,West,29848,ST,4.34,129192.24,EUR
+.1~386,386,AA,Market,4,15,500g Nut Muesli,12,North,3802,ST,3.57,14097.55,EUR
+.1~387,387,AA,Market,4,15,500g Nut Muesli,12,South,22607,ST,3.75,84791.46,EUR
+.1~388,388,AA,Market,4,15,500g Nut Muesli,12,West,12018,ST,4.34,51428.11,EUR
+.1~389,389,AA,Market,4,15,500g Original Muesli,12,North,4431,ST,3.7,16394.7,EUR
+.1~390,390,AA,Market,4,15,500g Raisin Muesli,12,North,13371,ST,4.26,57511.72,EUR
+.1~391,391,AA,Market,4,15,500g Raisin Muesli,12,South,14625,ST,4.06,58878.3,EUR
+.1~392,392,AA,Market,4,15,500g Raisin Muesli,12,West,38206,ST,4.13,154019.61,EUR
+.1~393,393,AA,Market,4,15,500g Strawberry Muesli,12,North,27441,ST,4.03,110666.5,EUR
+.1~394,394,AA,Market,4,15,500g Strawberry Muesli,12,South,14,ST,4.29,60.06,EUR
+.1~395,395,AA,Market,4,15,500g Strawberry Muesli,12,West,25373,ST,4.53,114343.2,EUR
+.1~396,396,AA,Market,4,16,1kg Blueberry Muesli,12,North,13717,ST,5.38,74912.7,EUR
+.1~397,397,AA,Market,4,16,1kg Blueberry Muesli,12,South,20552,ST,5.18,106672.75,EUR
+.1~398,398,AA,Market,4,16,1kg Blueberry Muesli,12,West,3743,ST,5.13,19685.06,EUR
+.1~399,399,AA,Market,4,16,1kg Mixed Fruit Muesli,12,North,87,ST,5.26,457.62,EUR
+.1~400,400,AA,Market,4,16,1kg Nut Muesli,12,North,15966,ST,4.61,73603.26,EUR
+.1~401,401,AA,Market,4,16,1kg Nut Muesli,12,South,51183,ST,4.65,236164.5,EUR
+.1~402,402,AA,Market,4,16,1kg Nut Muesli,12,West,2789,ST,5.05,13309.5,EUR
+.1~403,403,AA,Market,4,16,1kg Original Muesli,12,North,10632,ST,4.25,45186.0,EUR
+.1~404,404,AA,Market,4,16,1kg Raisin Muesli,12,South,3000,ST,5.3,15900.0,EUR
+.1~405,405,AA,Market,4,16,1kg Raisin Muesli,12,West,102,ST,5.0,510.0,EUR
+.1~406,406,AA,Market,4,16,1kg Strawberry Muesli,12,North,17379,ST,5.21,90612.66,EUR
+.1~407,407,AA,Market,4,16,1kg Strawberry Muesli,12,South,24667,ST,5.22,128839.25,EUR
+.1~408,408,AA,Market,4,16,1kg Strawberry Muesli,12,West,2279,ST,5.3,12078.7,EUR
+.1~409,409,AA,Market,4,16,500g Blueberry Muesli,12,North,8830,ST,4.19,36810.19,EUR
+.1~410,410,AA,Market,4,16,500g Blueberry Muesli,12,South,34872,ST,4.33,149856.6,EUR
+.1~411,411,AA,Market,4,16,500g Blueberry Muesli,12,West,33772,ST,4.54,151535.1,EUR
+.1~412,412,AA,Market,4,16,500g Mixed Fruit Muesli,12,North,7054,ST,4.13,29133.02,EUR
+.1~413,413,AA,Market,4,16,500g Mixed Fruit Muesli,12,West,8946,ST,4.13,36946.98,EUR
+.1~414,414,AA,Market,4,16,500g Nut Muesli,12,North,12917,ST,4.39,56204.07,EUR
+.1~415,415,AA,Market,4,16,500g Nut Muesli,12,South,18840,ST,4.05,75742.2,EUR
+.1~416,416,AA,Market,4,16,500g Nut Muesli,12,West,17955,ST,3.94,70835.88,EUR
+.1~417,417,AA,Market,4,16,500g Original Muesli,12,North,4202,ST,4.1,19061.8,EUR
+.1~418,418,AA,Market,4,16,500g Original Muesli,12,South,4580,ST,4.7,21526.0,EUR
+.1~419,419,AA,Market,4,16,500g Raisin Muesli,12,North,17844,ST,3.72,65647.2,EUR
+.1~420,420,AA,Market,4,16,500g Raisin Muesli,12,South,23519,ST,3.8,89246.3,EUR
+.1~421,421,AA,Market,4,16,500g Raisin Muesli,12,West,28697,ST,3.66,105238.3,EUR
+.1~422,422,AA,Market,4,16,500g Strawberry Muesli,12,North,18600,ST,4.67,87679.92,EUR
+.1~423,423,AA,Market,4,16,500g Strawberry Muesli,12,South,8873,ST,4.63,43182.5,EUR
+.1~424,424,AA,Market,4,16,500g Strawberry Muesli,12,West,16852,ST,4.83,80467.58,EUR
+.1~425,425,AA,Market,5,17,1kg Blueberry Muesli,12,South,32000,ST,4.96,158720.0,EUR
+.1~426,426,AA,Market,5,17,1kg Mixed Fruit Muesli,12,North,13702,ST,5.24,71892.52,EUR
+.1~427,427,AA,Market,5,17,1kg Mixed Fruit Muesli,12,South,10594,ST,5.26,55724.44,EUR
+.1~428,428,AA,Market,5,17,1kg Nut Muesli,12,North,8087,ST,4.6,37680.94,EUR
+.1~429,429,AA,Market,5,17,1kg Nut Muesli,12,South,23941,ST,4.62,110765.06,EUR
+.1~430,430,AA,Market,5,17,1kg Nut Muesli,12,West,5310,ST,4.66,24744.6,EUR
+.1~431,431,AA,Market,5,17,1kg Original Muesli,12,North,8720,ST,4.25,37060.0,EUR
+.1~432,432,AA,Market,5,17,1kg Original Muesli,12,South,10088,ST,4.25,42874.0,EUR
+.1~433,433,AA,Market,5,17,1kg Original Muesli,12,West,15500,ST,5.3,82150.0,EUR
+.1~434,434,AA,Market,5,17,1kg Raisin Muesli,12,North,13903,ST,5.15,71677.4,EUR
+.1~435,435,AA,Market,5,17,1kg Raisin Muesli,12,South,7337,ST,5.15,37785.55,EUR
+.1~436,436,AA,Market,5,17,1kg Raisin Muesli,12,West,9191,ST,5.06,48415.5,EUR
+.1~437,437,AA,Market,5,17,1kg Strawberry Muesli,12,North,44173,ST,5.18,228240.6,EUR
+.1~438,438,AA,Market,5,17,1kg Strawberry Muesli,12,South,32400,ST,5.16,167263.85,EUR
+.1~439,439,AA,Market,5,17,1kg Strawberry Muesli,12,West,4788,ST,5.2,24897.6,EUR
+.1~440,440,AA,Market,5,17,500g Blueberry Muesli,12,North,12616,ST,4.2,52264.0,EUR
+.1~441,441,AA,Market,5,17,500g Blueberry Muesli,12,South,18210,ST,4.28,78407.02,EUR
+.1~442,442,AA,Market,5,17,500g Blueberry Muesli,12,West,42411,ST,4.19,177538.19,EUR
+.1~443,443,AA,Market,5,17,500g Mixed Fruit Muesli,12,South,16000,ST,4.13,66080.0,EUR
+.1~444,444,AA,Market,5,17,500g Nut Muesli,12,North,12416,ST,4.05,50353.95,EUR
+.1~445,445,AA,Market,5,17,500g Nut Muesli,12,South,16732,ST,3.96,66319.37,EUR
+.1~446,446,AA,Market,5,17,500g Nut Muesli,12,West,14753,ST,3.9,57342.5,EUR
+.1~447,447,AA,Market,5,17,500g Original Muesli,12,North,5922,ST,3.6,21319.2,EUR
+.1~448,448,AA,Market,5,17,500g Original Muesli,12,South,20614,ST,3.6,74210.4,EUR
+.1~449,449,AA,Market,5,17,500g Raisin Muesli,12,North,6323,ST,3.51,23289.72,EUR
+.1~450,450,AA,Market,5,17,500g Raisin Muesli,12,South,10431,ST,3.72,38803.32,EUR
+.1~451,451,AA,Market,5,17,500g Raisin Muesli,12,West,17364,ST,3.99,69306.5,EUR
+.1~452,452,AA,Market,5,17,500g Strawberry Muesli,12,North,19886,ST,4.49,89270.15,EUR
+.1~453,453,AA,Market,5,17,500g Strawberry Muesli,12,South,13680,ST,4.5,61560.0,EUR
+.1~454,454,AA,Market,5,17,500g Strawberry Muesli,12,West,54791,ST,4.49,246084.45,EUR
+.1~455,455,AA,Market,5,18,1kg Blueberry Muesli,12,North,66782,ST,5.22,348380.82,EUR
+.1~456,456,AA,Market,5,18,1kg Blueberry Muesli,12,South,10886,ST,5.08,55295.8,EUR
+.1~457,457,AA,Market,5,18,1kg Blueberry Muesli,12,West,50598,ST,5.22,264303.76,EUR
+.1~458,458,AA,Market,5,18,1kg Mixed Fruit Muesli,12,North,17564,ST,5.23,91944.48,EUR
+.1~459,459,AA,Market,5,18,1kg Mixed Fruit Muesli,12,West,8678,ST,5.3,46152.64,EUR
+.1~460,460,AA,Market,5,18,1kg Nut Muesli,12,North,8794,ST,4.5,39573.0,EUR
+.1~461,461,AA,Market,5,18,1kg Nut Muesli,12,South,57227,ST,4.69,268549.26,EUR
+.1~462,462,AA,Market,5,18,1kg Nut Muesli,12,West,8353,ST,4.97,41397.89,EUR
+.1~463,463,AA,Market,5,18,1kg Original Muesli,12,West,2560,ST,4.25,10880.0,EUR
+.1~464,464,AA,Market,5,18,1kg Raisin Muesli,12,North,14692,ST,4.68,66255.1,EUR
+.1~465,465,AA,Market,5,18,1kg Raisin Muesli,12,South,42544,ST,4.14,174928.8,EUR
+.1~466,466,AA,Market,5,18,1kg Raisin Muesli,12,West,12255,ST,4.48,54902.4,EUR
+.1~467,467,AA,Market,5,18,1kg Strawberry Muesli,12,North,8464,ST,5.23,44581.7,EUR
+.1~468,468,AA,Market,5,18,1kg Strawberry Muesli,12,South,14608,ST,5.05,73808.2,EUR
+.1~469,469,AA,Market,5,18,1kg Strawberry Muesli,12,West,5063,ST,5.55,27959.1,EUR
+.1~470,470,AA,Market,5,18,500g Blueberry Muesli,12,North,5097,ST,5.05,26235.3,EUR
+.1~471,471,AA,Market,5,18,500g Blueberry Muesli,12,South,17111,ST,4.06,69219.85,EUR
+.1~472,472,AA,Market,5,18,500g Blueberry Muesli,12,West,6403,ST,4.85,29584.9,EUR
+.1~473,473,AA,Market,5,18,500g Mixed Fruit Muesli,12,North,569,ST,5.0,2845.0,EUR
+.1~474,474,AA,Market,5,18,500g Mixed Fruit Muesli,12,South,11558,ST,5.0,57790.0,EUR
+.1~475,475,AA,Market,5,18,500g Mixed Fruit Muesli,12,West,17831,ST,4.28,75894.9,EUR
+.1~476,476,AA,Market,5,18,500g Nut Muesli,12,North,23341,ST,4.4,101295.85,EUR
+.1~477,477,AA,Market,5,18,500g Nut Muesli,12,South,18646,ST,4.1,74832.8,EUR
+.1~478,478,AA,Market,5,18,500g Nut Muesli,12,West,18020,ST,4.35,75876.7,EUR
+.1~479,479,AA,Market,5,18,500g Original Muesli,12,North,31794,ST,4.08,128448.5,EUR
+.1~480,480,AA,Market,5,18,500g Original Muesli,12,South,20425,ST,3.76,76128.25,EUR
+.1~481,481,AA,Market,5,18,500g Original Muesli,12,West,15641,ST,3.63,56683.4,EUR
+.1~482,482,AA,Market,5,18,500g Raisin Muesli,12,North,7489,ST,5.0,37445.0,EUR
+.1~483,483,AA,Market,5,18,500g Raisin Muesli,12,South,5757,ST,4.46,26229.72,EUR
+.1~484,484,AA,Market,5,18,500g Raisin Muesli,12,West,7585,ST,5.0,37925.0,EUR
+.1~485,485,AA,Market,5,18,500g Strawberry Muesli,12,South,162,ST,4.45,720.9,EUR
+.1~486,486,AA,Market,5,18,500g Strawberry Muesli,12,West,14417,ST,4.42,63656.34,EUR
+.1~487,487,AA,Market,5,19,1kg Blueberry Muesli,12,North,30159,ST,5.04,152231.35,EUR
+.1~488,488,AA,Market,5,19,1kg Blueberry Muesli,12,South,23884,ST,5.25,124075.39,EUR
+.1~489,489,AA,Market,5,19,1kg Blueberry Muesli,12,West,1691,ST,5.13,8672.88,EUR
+.1~490,490,AA,Market,5,19,1kg Mixed Fruit Muesli,12,North,16764,ST,5.32,89823.3,EUR
+.1~491,491,AA,Market,5,19,1kg Mixed Fruit Muesli,12,South,11171,ST,5.2,58089.2,EUR
+.1~492,492,AA,Market,5,19,1kg Mixed Fruit Muesli,12,West,5860,ST,5.45,31937.0,EUR
+.1~493,493,AA,Market,5,19,1kg Nut Muesli,12,North,1616,ST,4.5,7272.0,EUR
+.1~494,494,AA,Market,5,19,1kg Nut Muesli,12,South,13874,ST,4.81,65860.09,EUR
+.1~495,495,AA,Market,5,19,1kg Nut Muesli,12,West,3504,ST,5.27,19588.74,EUR
+.1~496,496,AA,Market,5,19,1kg Original Muesli,12,North,20570,ST,5.06,103491.8,EUR
+.1~497,497,AA,Market,5,19,1kg Original Muesli,12,West,16500,ST,4.46,70650.0,EUR
+.1~498,498,AA,Market,5,19,1kg Raisin Muesli,12,North,1031,ST,3.95,4072.45,EUR
+.1~499,499,AA,Market,5,19,1kg Raisin Muesli,12,South,21862,ST,4.88,102726.85,EUR
+.1~500,500,AA,Market,5,19,1kg Raisin Muesli,12,West,7821,ST,5.23,41205.0,EUR
+.1~501,501,AA,Market,5,19,1kg Strawberry Muesli,12,North,32666,ST,4.96,161578.1,EUR
+.1~502,502,AA,Market,5,19,1kg Strawberry Muesli,12,South,20971,ST,5.4,112473.3,EUR
+.1~503,503,AA,Market,5,19,1kg Strawberry Muesli,12,West,1228,ST,5.7,6999.6,EUR
+.1~504,504,AA,Market,5,19,500g Blueberry Muesli,12,South,9839,ST,5.5,54114.5,EUR
+.1~505,505,AA,Market,5,19,500g Blueberry Muesli,12,West,15104,ST,4.6,64071.2,EUR
+.1~506,506,AA,Market,5,19,500g Mixed Fruit Muesli,12,South,6472,ST,4.24,28058.7,EUR
+.1~507,507,AA,Market,5,19,500g Mixed Fruit Muesli,12,West,12645,ST,4.25,53333.85,EUR
+.1~508,508,AA,Market,5,19,500g Nut Muesli,12,North,16380,ST,3.65,59403.68,EUR
+.1~509,509,AA,Market,5,19,500g Nut Muesli,12,South,30982,ST,3.82,116709.98,EUR
+.1~510,510,AA,Market,5,19,500g Nut Muesli,12,West,41492,ST,4.11,168679.64,EUR
+.1~511,511,AA,Market,5,19,500g Original Muesli,12,North,6209,ST,3.4,21110.6,EUR
+.1~512,512,AA,Market,5,19,500g Original Muesli,12,South,16721,ST,3.85,63221.2,EUR
+.1~513,513,AA,Market,5,19,500g Raisin Muesli,12,South,7475,ST,4.72,35224.5,EUR
+.1~514,514,AA,Market,5,19,500g Raisin Muesli,12,West,18485,ST,4.61,84875.5,EUR
+.1~515,515,AA,Market,5,19,500g Strawberry Muesli,12,North,12112,ST,4.63,55883.9,EUR
+.1~516,516,AA,Market,5,19,500g Strawberry Muesli,12,South,7327,ST,5.0,36635.0,EUR
+.1~517,517,AA,Market,5,19,500g Strawberry Muesli,12,West,26164,ST,4.4,114649.6,EUR
+.1~518,518,AA,Market,5,20,1kg Blueberry Muesli,12,North,10657,ST,5.35,57115.75,EUR
+.1~519,519,AA,Market,5,20,1kg Blueberry Muesli,12,South,15423,ST,5.35,82513.05,EUR
+.1~520,520,AA,Market,5,20,1kg Mixed Fruit Muesli,12,North,3667,ST,5.2,19068.4,EUR
+.1~521,521,AA,Market,5,20,1kg Nut Muesli,12,South,5356,ST,4.7,25173.2,EUR
+.1~522,522,AA,Market,5,20,1kg Raisin Muesli,12,North,8751,ST,4.75,41567.25,EUR
+.1~523,523,AA,Market,5,20,1kg Raisin Muesli,12,South,25522,ST,4.06,104136.7,EUR
+.1~524,524,AA,Market,5,20,1kg Raisin Muesli,12,West,11155,ST,4.76,53148.05,EUR
+.1~525,525,AA,Market,5,20,1kg Strawberry Muesli,12,North,33318,ST,5.51,181851.8,EUR
+.1~526,526,AA,Market,5,20,1kg Strawberry Muesli,12,South,53781,ST,5.25,282639.85,EUR
+.1~527,527,AA,Market,5,20,1kg Strawberry Muesli,12,West,19398,ST,5.32,103445.8,EUR
+.1~528,528,AA,Market,5,20,500g Blueberry Muesli,12,North,19036,ST,4.29,77712.23,EUR
+.1~529,529,AA,Market,5,20,500g Blueberry Muesli,12,South,35976,ST,4.32,155505.6,EUR
+.1~530,530,AA,Market,5,20,500g Blueberry Muesli,12,West,32250,ST,4.81,155252.2,EUR
+.1~531,531,AA,Market,5,20,500g Mixed Fruit Muesli,12,North,5214,ST,4.74,25088.25,EUR
+.1~532,532,AA,Market,5,20,500g Nut Muesli,12,North,47723,ST,3.61,171010.1,EUR
+.1~533,533,AA,Market,5,20,500g Nut Muesli,12,South,14182,ST,3.87,54997.9,EUR
+.1~534,534,AA,Market,5,20,500g Nut Muesli,12,West,29839,ST,3.88,114131.0,EUR
+.1~535,535,AA,Market,5,20,500g Original Muesli,12,North,11936,ST,3.91,47057.08,EUR
+.1~536,536,AA,Market,5,20,500g Original Muesli,12,South,20052,ST,3.74,74994.48,EUR
+.1~537,537,AA,Market,5,20,500g Raisin Muesli,12,North,3345,ST,5.0,16725.0,EUR
+.1~538,538,AA,Market,5,20,500g Raisin Muesli,12,South,11584,ST,3.92,45409.28,EUR
+.1~539,539,AA,Market,5,20,500g Raisin Muesli,12,West,9416,ST,4.44,40810.72,EUR
+.1~540,540,AA,Market,5,20,500g Strawberry Muesli,12,North,17399,ST,4.6,81080.0,EUR
+.1~541,541,AA,Market,5,20,500g Strawberry Muesli,12,South,26,ST,4.45,115.7,EUR
+.1~542,542,AA,Market,5,20,500g Strawberry Muesli,12,West,19048,ST,4.56,84412.0,EUR
+.1~543,543,AA,Market,6,21,1kg Blueberry Muesli,12,North,9035,ST,5.83,50622.5,EUR
+.1~544,544,AA,Market,6,21,1kg Blueberry Muesli,12,South,16953,ST,5.64,93948.7,EUR
+.1~545,545,AA,Market,6,21,1kg Mixed Fruit Muesli,12,North,5000,ST,6.5,32500.0,EUR
+.1~546,546,AA,Market,6,21,1kg Nut Muesli,12,North,2098,ST,7.0,14686.0,EUR
+.1~547,547,AA,Market,6,21,1kg Nut Muesli,12,South,18902,ST,5.08,95514.0,EUR
+.1~548,548,AA,Market,6,21,1kg Original Muesli,12,North,3258,ST,6.5,21177.0,EUR
+.1~549,549,AA,Market,6,21,1kg Raisin Muesli,12,North,30061,ST,5.67,169787.35,EUR
+.1~550,550,AA,Market,6,21,1kg Raisin Muesli,12,South,62082,ST,4.74,294183.99,EUR
+.1~551,551,AA,Market,6,21,1kg Raisin Muesli,12,West,22433,ST,5.4,118687.76,EUR
+.1~552,552,AA,Market,6,21,1kg Strawberry Muesli,12,North,15668,ST,5.63,87974.4,EUR
+.1~553,553,AA,Market,6,21,1kg Strawberry Muesli,12,South,7712,ST,5.01,38568.35,EUR
+.1~554,554,AA,Market,6,21,500g Blueberry Muesli,12,North,22750,ST,4.28,97265.49,EUR
+.1~555,555,AA,Market,6,21,500g Blueberry Muesli,12,South,51421,ST,4.22,217382.16,EUR
+.1~556,556,AA,Market,6,21,500g Blueberry Muesli,12,West,32073,ST,4.08,130251.39,EUR
+.1~557,557,AA,Market,6,21,500g Mixed Fruit Muesli,12,North,1154,ST,4.5,5193.0,EUR
+.1~558,558,AA,Market,6,21,500g Mixed Fruit Muesli,12,South,11648,ST,4.83,56317.0,EUR
+.1~559,559,AA,Market,6,21,500g Mixed Fruit Muesli,12,West,13812,ST,4.13,57043.56,EUR
+.1~560,560,AA,Market,6,21,500g Nut Muesli,12,North,25254,ST,3.74,94403.0,EUR
+.1~561,561,AA,Market,6,21,500g Nut Muesli,12,South,20697,ST,3.75,78594.54,EUR
+.1~562,562,AA,Market,6,21,500g Nut Muesli,12,West,39085,ST,3.8,149778.14,EUR
+.1~563,563,AA,Market,6,21,500g Original Muesli,12,North,10810,ST,4.23,46112.8,EUR
+.1~564,564,AA,Market,6,21,500g Raisin Muesli,12,North,8183,ST,4.5,36823.5,EUR
+.1~565,565,AA,Market,6,21,500g Raisin Muesli,12,South,7817,ST,4.5,35176.5,EUR
+.1~566,566,AA,Market,6,21,500g Strawberry Muesli,12,North,10557,ST,3.9,41172.3,EUR
+.1~567,567,AA,Market,6,21,500g Strawberry Muesli,12,South,1285,ST,4.8,6168.0,EUR
+.1~568,568,AA,Market,6,21,500g Strawberry Muesli,12,West,54812,ST,3.94,216298.21,EUR
+.1~569,569,AA,Market,6,22,1kg Blueberry Muesli,12,North,4347,ST,5.0,21735.0,EUR
+.1~570,570,AA,Market,6,22,1kg Blueberry Muesli,12,South,16215,ST,5.11,83144.1,EUR
+.1~571,571,AA,Market,6,22,1kg Mixed Fruit Muesli,12,North,16000,ST,5.08,81066.0,EUR
+.1~572,572,AA,Market,6,22,1kg Nut Muesli,12,North,13690,ST,4.9,66784.6,EUR
+.1~573,573,AA,Market,6,22,1kg Nut Muesli,12,South,62803,ST,4.87,304952.49,EUR
+.1~574,574,AA,Market,6,22,1kg Nut Muesli,12,West,15887,ST,5.53,89424.23,EUR
+.1~575,575,AA,Market,6,22,1kg Original Muesli,12,North,46361,ST,4.53,210371.15,EUR
+.1~576,576,AA,Market,6,22,1kg Original Muesli,12,West,1742,ST,6.5,11323.0,EUR
+.1~577,577,AA,Market,6,22,1kg Raisin Muesli,12,North,22300,ST,4.94,110018.45,EUR
+.1~578,578,AA,Market,6,22,1kg Raisin Muesli,12,South,7307,ST,5.35,39092.45,EUR
+.1~579,579,AA,Market,6,22,1kg Raisin Muesli,12,West,7755,ST,5.0,38775.0,EUR
+.1~580,580,AA,Market,6,22,1kg Strawberry Muesli,12,North,19093,ST,5.0,95465.0,EUR
+.1~581,581,AA,Market,6,22,500g Blueberry Muesli,12,North,12493,ST,4.23,52845.39,EUR
+.1~582,582,AA,Market,6,22,500g Blueberry Muesli,12,South,40156,ST,4.03,159982.84,EUR
+.1~583,583,AA,Market,6,22,500g Blueberry Muesli,12,West,43738,ST,4.25,185988.55,EUR
+.1~584,584,AA,Market,6,22,500g Mixed Fruit Muesli,12,North,3527,ST,5.1,17987.7,EUR
+.1~585,585,AA,Market,6,22,500g Mixed Fruit Muesli,12,South,13104,ST,4.78,63616.44,EUR
+.1~586,586,AA,Market,6,22,500g Mixed Fruit Muesli,12,West,4656,ST,4.5,20952.0,EUR
+.1~587,587,AA,Market,6,22,500g Nut Muesli,12,North,14568,ST,4.12,59519.32,EUR
+.1~588,588,AA,Market,6,22,500g Nut Muesli,12,South,2460,ST,5.2,12792.0,EUR
+.1~589,589,AA,Market,6,22,500g Nut Muesli,12,West,29257,ST,3.83,112015.7,EUR
+.1~590,590,AA,Market,6,22,500g Original Muesli,12,North,7943,ST,4.57,36350.85,EUR
+.1~591,591,AA,Market,6,22,500g Original Muesli,12,South,9190,ST,4.45,40895.5,EUR
+.1~592,592,AA,Market,6,22,500g Raisin Muesli,12,South,26747,ST,4.13,108850.4,EUR
+.1~593,593,AA,Market,6,22,500g Raisin Muesli,12,West,5181,ST,3.7,19169.7,EUR
+.1~594,594,AA,Market,6,22,500g Strawberry Muesli,12,North,7083,ST,4.49,32292.23,EUR
+.1~595,595,AA,Market,6,22,500g Strawberry Muesli,12,South,20959,ST,4.17,87979.31,EUR
+.1~596,596,AA,Market,6,22,500g Strawberry Muesli,12,West,43484,ST,4.35,189208.45,EUR
+.1~597,597,AA,Market,6,23,1kg Blueberry Muesli,12,North,19595,ST,5.13,101544.77,EUR
+.1~598,598,AA,Market,6,23,1kg Blueberry Muesli,12,South,42065,ST,5.63,232031.43,EUR
+.1~599,599,AA,Market,6,23,1kg Blueberry Muesli,12,West,3378,ST,5.57,18815.46,EUR
+.1~600,600,AA,Market,6,23,1kg Nut Muesli,12,North,13448,ST,5.32,70831.5,EUR
+.1~601,601,AA,Market,6,23,1kg Nut Muesli,12,South,42484,ST,5.2,216271.19,EUR
+.1~602,602,AA,Market,6,23,1kg Nut Muesli,12,West,49635,ST,5.24,258390.55,EUR
+.1~603,603,AA,Market,6,23,1kg Original Muesli,12,North,3041,ST,6.5,19766.5,EUR
+.1~604,604,AA,Market,6,23,1kg Original Muesli,12,South,1713,ST,4.55,7794.15,EUR
+.1~605,605,AA,Market,6,23,1kg Raisin Muesli,12,North,3105,ST,5.23,16239.15,EUR
+.1~606,606,AA,Market,6,23,1kg Raisin Muesli,12,South,10697,ST,5.23,55945.31,EUR
+.1~607,607,AA,Market,6,23,1kg Strawberry Muesli,12,North,30649,ST,5.11,156482.4,EUR
+.1~608,608,AA,Market,6,23,1kg Strawberry Muesli,12,South,12985,ST,5.7,71626.5,EUR
+.1~609,609,AA,Market,6,23,1kg Strawberry Muesli,12,West,9137,ST,5.63,53425.95,EUR
+.1~610,610,AA,Market,6,23,500g Blueberry Muesli,12,North,31668,ST,4.18,132954.45,EUR
+.1~611,611,AA,Market,6,23,500g Blueberry Muesli,12,South,26986,ST,4.1,110475.8,EUR
+.1~612,612,AA,Market,6,23,500g Blueberry Muesli,12,West,33795,ST,4.61,154850.12,EUR
+.1~613,613,AA,Market,6,23,500g Mixed Fruit Muesli,12,North,4164,ST,4.5,18738.0,EUR
+.1~614,614,AA,Market,6,23,500g Mixed Fruit Muesli,12,South,4653,ST,4.5,20938.5,EUR
+.1~615,615,AA,Market,6,23,500g Mixed Fruit Muesli,12,West,14841,ST,4.75,70441.5,EUR
+.1~616,616,AA,Market,6,23,500g Nut Muesli,12,North,33083,ST,3.89,128383.53,EUR
+.1~617,617,AA,Market,6,23,500g Nut Muesli,12,South,13149,ST,3.77,47540.85,EUR
+.1~618,618,AA,Market,6,23,500g Nut Muesli,12,West,15295,ST,3.92,59711.3,EUR
+.1~619,619,AA,Market,6,23,500g Original Muesli,12,South,5490,ST,3.49,19160.1,EUR
+.1~620,620,AA,Market,6,23,500g Original Muesli,12,West,5524,ST,3.76,20770.24,EUR
+.1~621,621,AA,Market,6,23,500g Raisin Muesli,12,North,24294,ST,3.86,92797.04,EUR
+.1~622,622,AA,Market,6,23,500g Raisin Muesli,12,South,41545,ST,4.29,177256.0,EUR
+.1~623,623,AA,Market,6,23,500g Raisin Muesli,12,West,12143,ST,4.66,56525.0,EUR
+.1~624,624,AA,Market,6,23,500g Strawberry Muesli,12,North,7999,ST,4.22,33289.3,EUR
+.1~625,625,AA,Market,6,23,500g Strawberry Muesli,12,South,4530,ST,4.0,18120.0,EUR
+.1~626,626,AA,Market,6,23,500g Strawberry Muesli,12,West,15171,ST,4.87,74174.0,EUR
+.1~627,627,AA,Market,6,24,1kg Blueberry Muesli,12,North,332,ST,5.57,1849.24,EUR
+.1~628,628,AA,Market,6,24,1kg Blueberry Muesli,12,South,13497,ST,5.75,77607.75,EUR
+.1~629,629,AA,Market,6,24,1kg Blueberry Muesli,12,West,2469,ST,5.75,14196.75,EUR
+.1~630,630,AA,Market,6,24,1kg Mixed Fruit Muesli,12,North,11189,ST,5.63,63816.34,EUR
+.1~631,631,AA,Market,6,24,1kg Mixed Fruit Muesli,12,South,20445,ST,5.06,103451.7,EUR
+.1~632,632,AA,Market,6,24,1kg Nut Muesli,12,North,27026,ST,5.37,144961.06,EUR
+.1~633,633,AA,Market,6,24,1kg Nut Muesli,12,South,33095,ST,5.14,167964.86,EUR
+.1~634,634,AA,Market,6,24,1kg Nut Muesli,12,West,3258,ST,5.44,17723.52,EUR
+.1~635,635,AA,Market,6,24,1kg Original Muesli,12,North,24432,ST,5.58,135772.05,EUR
+.1~636,636,AA,Market,6,24,1kg Original Muesli,12,South,3698,ST,5.45,20154.1,EUR
+.1~637,637,AA,Market,6,24,1kg Original Muesli,12,West,3678,ST,5.45,20045.1,EUR
+.1~638,638,AA,Market,6,24,1kg Raisin Muesli,12,North,30225,ST,5.29,157490.0,EUR
+.1~639,639,AA,Market,6,24,1kg Raisin Muesli,12,South,46217,ST,4.33,197413.3,EUR
+.1~640,640,AA,Market,6,24,1kg Strawberry Muesli,12,North,15780,ST,6.17,97624.72,EUR
+.1~641,641,AA,Market,6,24,1kg Strawberry Muesli,12,South,8145,ST,5.85,45896.52,EUR
+.1~642,642,AA,Market,6,24,1kg Strawberry Muesli,12,West,8334,ST,6.3,52789.6,EUR
+.1~643,643,AA,Market,6,24,500g Blueberry Muesli,12,North,13942,ST,4.07,56800.44,EUR
+.1~644,644,AA,Market,6,24,500g Blueberry Muesli,12,South,44432,ST,4.19,186436.81,EUR
+.1~645,645,AA,Market,6,24,500g Blueberry Muesli,12,West,53202,ST,4.25,226363.27,EUR
+.1~646,646,AA,Market,6,24,500g Mixed Fruit Muesli,12,North,19469,ST,4.09,78598.72,EUR
+.1~647,647,AA,Market,6,24,500g Mixed Fruit Muesli,12,South,7316,ST,4.58,33507.28,EUR
+.1~648,648,AA,Market,6,24,500g Mixed Fruit Muesli,12,West,33599,ST,4.27,142455.77,EUR
+.1~649,649,AA,Market,6,24,500g Nut Muesli,12,West,20450,ST,3.9,79755.0,EUR
+.1~650,650,AA,Market,6,24,500g Original Muesli,12,North,10090,ST,3.5,35121.16,EUR
+.1~651,651,AA,Market,6,24,500g Original Muesli,12,South,18112,ST,3.63,64949.83,EUR
+.1~652,652,AA,Market,6,24,500g Original Muesli,12,West,4487,ST,3.76,16871.12,EUR
+.1~653,653,AA,Market,6,24,500g Raisin Muesli,12,North,9124,ST,4.19,38071.44,EUR
+.1~654,654,AA,Market,6,24,500g Raisin Muesli,12,South,13229,ST,4.3,56985.46,EUR
+.1~655,655,AA,Market,6,24,500g Raisin Muesli,12,West,32910,ST,4.07,133771.04,EUR
+.1~656,656,AA,Market,6,24,500g Strawberry Muesli,12,South,4894,ST,5.0,24470.0,EUR
+.1~657,657,AA,Market,6,24,500g Strawberry Muesli,12,West,14620,ST,4.15,60657.87,EUR
+.1~658,658,AA,Market,7,25,1kg Blueberry Muesli,12,North,12737,ST,5.73,68730.45,EUR
+.1~659,659,AA,Market,7,25,1kg Blueberry Muesli,12,South,34447,ST,5.09,175323.65,EUR
+.1~660,660,AA,Market,7,25,1kg Blueberry Muesli,12,West,5802,ST,6.66,38175.0,EUR
+.1~661,661,AA,Market,7,25,1kg Mixed Fruit Muesli,12,North,26310,ST,5.59,146493.1,EUR
+.1~662,662,AA,Market,7,25,1kg Mixed Fruit Muesli,12,South,21332,ST,5.16,109859.4,EUR
+.1~663,663,AA,Market,7,25,1kg Nut Muesli,12,South,10674,ST,4.6,49100.4,EUR
+.1~664,664,AA,Market,7,25,1kg Nut Muesli,12,West,5000,ST,7.0,35000.0,EUR
+.1~665,665,AA,Market,7,25,1kg Original Muesli,12,North,24479,ST,4.57,111116.5,EUR
+.1~666,666,AA,Market,7,25,1kg Original Muesli,12,South,4594,ST,4.25,19524.5,EUR
+.1~667,667,AA,Market,7,25,1kg Original Muesli,12,West,7785,ST,5.0,38727.0,EUR
+.1~668,668,AA,Market,7,25,1kg Raisin Muesli,12,North,5368,ST,5.0,26840.0,EUR
+.1~669,669,AA,Market,7,25,1kg Raisin Muesli,12,West,10388,ST,5.99,61832.24,EUR
+.1~670,670,AA,Market,7,25,1kg Strawberry Muesli,12,North,2980,ST,6.5,19370.0,EUR
+.1~671,671,AA,Market,7,25,1kg Strawberry Muesli,12,South,16000,ST,5.0,80000.0,EUR
+.1~672,672,AA,Market,7,25,1kg Strawberry Muesli,12,West,2020,ST,6.5,13130.0,EUR
+.1~673,673,AA,Market,7,25,500g Blueberry Muesli,12,North,27080,ST,4.47,120705.61,EUR
+.1~674,674,AA,Market,7,25,500g Blueberry Muesli,12,South,50054,ST,4.31,215332.72,EUR
+.1~675,675,AA,Market,7,25,500g Blueberry Muesli,12,West,46927,ST,4.19,196700.22,EUR
+.1~676,676,AA,Market,7,25,500g Mixed Fruit Muesli,12,North,18555,ST,4.1,75357.0,EUR
+.1~677,677,AA,Market,7,25,500g Mixed Fruit Muesli,12,South,14363,ST,3.9,55352.7,EUR
+.1~678,678,AA,Market,7,25,500g Nut Muesli,12,North,29623,ST,4.08,119548.0,EUR
+.1~679,679,AA,Market,7,25,500g Nut Muesli,12,South,4511,ST,3.99,17998.89,EUR
+.1~680,680,AA,Market,7,25,500g Nut Muesli,12,West,18625,ST,4.32,78468.76,EUR
+.1~681,681,AA,Market,7,25,500g Original Muesli,12,South,20297,ST,3.15,63935.55,EUR
+.1~682,682,AA,Market,7,25,500g Raisin Muesli,12,South,1660,ST,3.89,6457.4,EUR
+.1~683,683,AA,Market,7,25,500g Strawberry Muesli,12,North,35502,ST,4.54,158478.21,EUR
+.1~684,684,AA,Market,7,25,500g Strawberry Muesli,12,South,23116,ST,4.22,97585.92,EUR
+.1~685,685,AA,Market,7,25,500g Strawberry Muesli,12,West,44860,ST,4.33,194744.98,EUR
+.1~686,686,AA,Market,7,26,1kg Blueberry Muesli,12,North,5849,ST,5.75,33631.75,EUR
+.1~687,687,AA,Market,7,26,1kg Blueberry Muesli,12,South,24055,ST,5.75,138316.25,EUR
+.1~688,688,AA,Market,7,26,1kg Blueberry Muesli,12,West,2138,ST,5.5,12287.5,EUR
+.1~689,689,AA,Market,7,26,1kg Mixed Fruit Muesli,12,North,3919,ST,5.45,21358.55,EUR
+.1~690,690,AA,Market,7,26,1kg Mixed Fruit Muesli,12,South,6805,ST,5.45,37087.25,EUR
+.1~691,691,AA,Market,7,26,1kg Nut Muesli,12,North,16036,ST,4.83,75398.0,EUR
+.1~692,692,AA,Market,7,26,1kg Nut Muesli,12,South,13154,ST,5.5,72347.0,EUR
+.1~693,693,AA,Market,7,26,1kg Nut Muesli,12,West,2810,ST,5.5,15455.0,EUR
+.1~694,694,AA,Market,7,26,1kg Original Muesli,12,North,2649,ST,5.37,15427.5,EUR
+.1~695,695,AA,Market,7,26,1kg Raisin Muesli,12,North,5344,ST,5.0,26720.0,EUR
+.1~696,696,AA,Market,7,26,1kg Raisin Muesli,12,South,26656,ST,4.34,116480.0,EUR
+.1~697,697,AA,Market,7,26,1kg Strawberry Muesli,12,North,19791,ST,5.0,98955.0,EUR
+.1~698,698,AA,Market,7,26,1kg Strawberry Muesli,12,South,24517,ST,4.9,120133.3,EUR
+.1~699,699,AA,Market,7,26,1kg Strawberry Muesli,12,West,2109,ST,4.9,10334.1,EUR
+.1~700,700,AA,Market,7,26,500g Blueberry Muesli,12,North,8589,ST,4.16,35805.1,EUR
+.1~701,701,AA,Market,7,26,500g Blueberry Muesli,12,South,59450,ST,4.15,246650.42,EUR
+.1~702,702,AA,Market,7,26,500g Blueberry Muesli,12,West,46348,ST,4.19,193727.43,EUR
+.1~703,703,AA,Market,7,26,500g Mixed Fruit Muesli,12,North,12954,ST,4.52,58655.88,EUR
+.1~704,704,AA,Market,7,26,500g Mixed Fruit Muesli,12,South,8190,ST,4.75,38796.5,EUR
+.1~705,705,AA,Market,7,26,500g Mixed Fruit Muesli,12,West,4788,ST,4.5,21546.0,EUR
+.1~706,706,AA,Market,7,26,500g Nut Muesli,12,North,18943,ST,3.83,72279.93,EUR
+.1~707,707,AA,Market,7,26,500g Nut Muesli,12,South,3441,ST,5.0,17205.0,EUR
+.1~708,708,AA,Market,7,26,500g Nut Muesli,12,West,8674,ST,3.9,33828.6,EUR
+.1~709,709,AA,Market,7,26,500g Original Muesli,12,North,9155,ST,4.16,38159.16,EUR
+.1~710,710,AA,Market,7,26,500g Raisin Muesli,12,North,10098,ST,3.92,39613.15,EUR
+.1~711,711,AA,Market,7,26,500g Raisin Muesli,12,South,17617,ST,4.2,73802.1,EUR
+.1~712,712,AA,Market,7,26,500g Raisin Muesli,12,West,27406,ST,4.08,111561.64,EUR
+.1~713,713,AA,Market,7,26,500g Strawberry Muesli,12,North,23888,ST,4.31,103037.96,EUR
+.1~714,714,AA,Market,7,26,500g Strawberry Muesli,12,South,13943,ST,4.12,57173.46,EUR
+.1~715,715,AA,Market,7,26,500g Strawberry Muesli,12,West,55055,ST,4.24,233361.2,EUR
+.1~716,716,AA,Market,7,27,1kg Blueberry Muesli,12,North,40,ST,5.26,210.4,EUR
+.1~717,717,AA,Market,7,27,1kg Blueberry Muesli,12,South,15960,ST,5.26,83949.6,EUR
+.1~718,718,AA,Market,7,27,1kg Nut Muesli,12,North,10319,ST,5.88,61352.32,EUR
+.1~719,719,AA,Market,7,27,1kg Nut Muesli,12,South,21681,ST,5.62,121687.68,EUR
+.1~720,720,AA,Market,7,27,1kg Original Muesli,12,South,4684,ST,4.55,21312.2,EUR
+.1~721,721,AA,Market,7,27,1kg Original Muesli,12,West,11302,ST,4.55,51424.1,EUR
+.1~722,722,AA,Market,7,27,1kg Raisin Muesli,12,North,12966,ST,5.0,64830.0,EUR
+.1~723,723,AA,Market,7,27,1kg Raisin Muesli,12,South,42281,ST,5.0,211405.0,EUR
+.1~724,724,AA,Market,7,27,1kg Raisin Muesli,12,West,8715,ST,5.0,43575.0,EUR
+.1~725,725,AA,Market,7,27,1kg Strawberry Muesli,12,North,31804,ST,4.97,158271.9,EUR
+.1~726,726,AA,Market,7,27,1kg Strawberry Muesli,12,South,33737,ST,4.93,166499.9,EUR
+.1~727,727,AA,Market,7,27,1kg Strawberry Muesli,12,West,42,ST,4.9,205.8,EUR
+.1~728,728,AA,Market,7,27,500g Blueberry Muesli,12,North,10065,ST,3.92,39397.85,EUR
+.1~729,729,AA,Market,7,27,500g Blueberry Muesli,12,South,44870,ST,4.07,182415.97,EUR
+.1~730,730,AA,Market,7,27,500g Blueberry Muesli,12,West,4536,ST,4.66,21137.76,EUR
+.1~731,731,AA,Market,7,27,500g Mixed Fruit Muesli,12,North,6022,ST,4.79,28863.02,EUR
+.1~732,732,AA,Market,7,27,500g Mixed Fruit Muesli,12,South,17426,ST,4.51,78628.96,EUR
+.1~733,733,AA,Market,7,27,500g Mixed Fruit Muesli,12,West,11718,ST,4.51,52890.52,EUR
+.1~734,734,AA,Market,7,27,500g Nut Muesli,12,North,25643,ST,4.13,103754.18,EUR
+.1~735,735,AA,Market,7,27,500g Nut Muesli,12,South,14847,ST,3.8,56337.18,EUR
+.1~736,736,AA,Market,7,27,500g Nut Muesli,12,West,36413,ST,3.71,134800.45,EUR
+.1~737,737,AA,Market,7,27,500g Original Muesli,12,North,5378,ST,3.74,20113.72,EUR
+.1~738,738,AA,Market,7,27,500g Original Muesli,12,South,9906,ST,3.75,37156.94,EUR
+.1~739,739,AA,Market,7,27,500g Raisin Muesli,12,North,4615,ST,3.95,18229.25,EUR
+.1~740,740,AA,Market,7,27,500g Raisin Muesli,12,South,4547,ST,4.22,19292.2,EUR
+.1~741,741,AA,Market,7,27,500g Raisin Muesli,12,West,10346,ST,3.78,39107.88,EUR
+.1~742,742,AA,Market,7,27,500g Strawberry Muesli,12,North,18602,ST,4.21,77992.59,EUR
+.1~743,743,AA,Market,7,27,500g Strawberry Muesli,12,South,14137,ST,4.09,58026.86,EUR
+.1~744,744,AA,Market,7,27,500g Strawberry Muesli,12,West,51261,ST,4.25,217864.39,EUR
+.1~745,745,AA,Market,7,28,1kg Blueberry Muesli,12,North,21493,ST,5.97,125955.66,EUR
+.1~746,746,AA,Market,7,28,1kg Blueberry Muesli,12,South,15161,ST,5.67,84198.24,EUR
+.1~747,747,AA,Market,7,28,1kg Blueberry Muesli,12,West,79,ST,5.94,522.92,EUR
+.1~748,748,AA,Market,7,28,1kg Nut Muesli,12,South,15956,ST,4.5,71802.0,EUR
+.1~749,749,AA,Market,7,28,1kg Original Muesli,12,North,10604,ST,4.25,45067.0,EUR
+.1~750,750,AA,Market,7,28,1kg Original Muesli,12,South,5396,ST,4.25,22933.0,EUR
+.1~751,751,AA,Market,7,28,1kg Raisin Muesli,12,North,11674,ST,4.98,58136.52,EUR
+.1~752,752,AA,Market,7,28,1kg Raisin Muesli,12,South,11283,ST,5.0,56415.0,EUR
+.1~753,753,AA,Market,7,28,1kg Raisin Muesli,12,West,4755,ST,5.0,23775.0,EUR
+.1~754,754,AA,Market,7,28,1kg Strawberry Muesli,12,North,28531,ST,5.22,147109.56,EUR
+.1~755,755,AA,Market,7,28,1kg Strawberry Muesli,12,South,23783,ST,5.58,132613.08,EUR
+.1~756,756,AA,Market,7,28,1kg Strawberry Muesli,12,West,6000,ST,5.0,30000.0,EUR
+.1~757,757,AA,Market,7,28,500g Blueberry Muesli,12,South,14105,ST,4.19,59214.09,EUR
+.1~758,758,AA,Market,7,28,500g Blueberry Muesli,12,West,6848,ST,4.17,28556.16,EUR
+.1~759,759,AA,Market,7,28,500g Mixed Fruit Muesli,12,North,4600,ST,4.48,20688.76,EUR
+.1~760,760,AA,Market,7,28,500g Mixed Fruit Muesli,12,South,27953,ST,4.14,115867.86,EUR
+.1~761,761,AA,Market,7,28,500g Nut Muesli,12,North,34786,ST,3.89,136247.12,EUR
+.1~762,762,AA,Market,7,28,500g Nut Muesli,12,South,25138,ST,4.44,110589.09,EUR
+.1~763,763,AA,Market,7,28,500g Nut Muesli,12,West,26394,ST,4.46,115591.38,EUR
+.1~764,764,AA,Market,7,28,500g Original Muesli,12,North,10878,ST,3.74,40684.76,EUR
+.1~765,765,AA,Market,7,28,500g Original Muesli,12,South,13462,ST,4.32,57632.8,EUR
+.1~766,766,AA,Market,7,28,500g Original Muesli,12,West,17265,ST,3.44,59203.1,EUR
+.1~767,767,AA,Market,7,28,500g Raisin Muesli,12,North,7264,ST,3.83,27950.94,EUR
+.1~768,768,AA,Market,7,28,500g Raisin Muesli,12,South,14226,ST,3.78,53822.19,EUR
+.1~769,769,AA,Market,7,28,500g Raisin Muesli,12,West,32541,ST,3.87,126098.4,EUR
+.1~770,770,AA,Market,7,28,500g Strawberry Muesli,12,North,57907,ST,4.23,244946.61,EUR
+.1~771,771,AA,Market,7,28,500g Strawberry Muesli,12,South,24956,ST,4.17,105145.11,EUR
+.1~772,772,AA,Market,7,28,500g Strawberry Muesli,12,West,67986,ST,4.26,289736.46,EUR
+.1~773,773,AA,Market,8,29,1kg Blueberry Muesli,12,South,11273,ST,4.96,55914.08,EUR
+.1~774,774,AA,Market,8,29,1kg Mixed Fruit Muesli,12,North,5767,ST,5.45,31430.15,EUR
+.1~775,775,AA,Market,8,29,1kg Mixed Fruit Muesli,12,South,42233,ST,5.45,230169.85,EUR
+.1~776,776,AA,Market,8,29,1kg Nut Muesli,12,South,44,ST,4.5,198.0,EUR
+.1~777,777,AA,Market,8,29,1kg Original Muesli,12,North,6185,ST,4.25,26286.25,EUR
+.1~778,778,AA,Market,8,29,1kg Original Muesli,12,South,9815,ST,4.25,41713.75,EUR
+.1~779,779,AA,Market,8,29,1kg Raisin Muesli,12,North,241,ST,4.98,1200.18,EUR
+.1~780,780,AA,Market,8,29,1kg Raisin Muesli,12,South,4085,ST,4.98,20343.3,EUR
+.1~781,781,AA,Market,8,29,1kg Strawberry Muesli,12,North,7222,ST,5.62,40754.65,EUR
+.1~782,782,AA,Market,8,29,1kg Strawberry Muesli,12,South,14464,ST,5.39,78482.71,EUR
+.1~783,783,AA,Market,8,29,500g Blueberry Muesli,12,North,11953,ST,4.25,50800.25,EUR
+.1~784,784,AA,Market,8,29,500g Blueberry Muesli,12,South,14080,ST,4.25,59840.0,EUR
+.1~785,785,AA,Market,8,29,500g Blueberry Muesli,12,West,17014,ST,4.25,72309.5,EUR
+.1~786,786,AA,Market,8,29,500g Mixed Fruit Muesli,12,West,3050,ST,5.5,16775.0,EUR
+.1~787,787,AA,Market,8,29,500g Nut Muesli,12,North,10391,ST,4.66,48801.16,EUR
+.1~788,788,AA,Market,8,29,500g Nut Muesli,12,South,20128,ST,3.91,78484.04,EUR
+.1~789,789,AA,Market,8,29,500g Nut Muesli,12,West,32719,ST,3.92,126441.19,EUR
+.1~790,790,AA,Market,8,29,500g Original Muesli,12,North,5351,ST,3.74,20012.74,EUR
+.1~791,791,AA,Market,8,29,500g Original Muesli,12,South,9203,ST,3.74,34419.22,EUR
+.1~792,792,AA,Market,8,29,500g Raisin Muesli,12,North,9598,ST,3.9,37432.2,EUR
+.1~793,793,AA,Market,8,29,500g Raisin Muesli,12,South,15493,ST,3.76,58118.11,EUR
+.1~794,794,AA,Market,8,29,500g Raisin Muesli,12,West,42710,ST,3.81,162746.7,EUR
+.1~795,795,AA,Market,8,29,500g Strawberry Muesli,12,North,16004,ST,4.59,72781.84,EUR
+.1~796,796,AA,Market,8,29,500g Strawberry Muesli,12,South,5376,ST,4.19,22525.44,EUR
+.1~797,797,AA,Market,8,29,500g Strawberry Muesli,12,West,15001,ST,4.68,72389.1,EUR
+.1~798,798,AA,Market,8,30,1kg Blueberry Muesli,12,North,16050,ST,5.32,85153.51,EUR
+.1~799,799,AA,Market,8,30,1kg Blueberry Muesli,12,South,25041,ST,4.96,124203.36,EUR
+.1~800,800,AA,Market,8,30,1kg Blueberry Muesli,12,West,6909,ST,5.57,38483.13,EUR
+.1~801,801,AA,Market,8,30,1kg Nut Muesli,12,North,7324,ST,5.4,39828.0,EUR
+.1~802,802,AA,Market,8,30,1kg Nut Muesli,12,South,40676,ST,5.04,200172.0,EUR
+.1~803,803,AA,Market,8,30,1kg Raisin Muesli,12,South,10748,ST,4.98,53525.04,EUR
+.1~804,804,AA,Market,8,30,1kg Strawberry Muesli,12,North,15886,ST,6.19,98350.3,EUR
+.1~805,805,AA,Market,8,30,1kg Strawberry Muesli,12,South,5400,ST,6.76,36504.0,EUR
+.1~806,806,AA,Market,8,30,500g Blueberry Muesli,12,West,1340,ST,5.5,7370.0,EUR
+.1~807,807,AA,Market,8,30,500g Mixed Fruit Muesli,12,North,4917,ST,4.54,22302.74,EUR
+.1~808,808,AA,Market,8,30,500g Mixed Fruit Muesli,12,South,13797,ST,4.58,63190.26,EUR
+.1~809,809,AA,Market,8,30,500g Nut Muesli,12,North,16408,ST,4.79,80718.08,EUR
+.1~810,810,AA,Market,8,30,500g Nut Muesli,12,South,3554,ST,3.85,14134.1,EUR
+.1~811,811,AA,Market,8,30,500g Nut Muesli,12,West,46094,ST,4.26,195473.92,EUR
+.1~812,812,AA,Market,8,30,500g Original Muesli,12,North,33586,ST,3.66,123531.28,EUR
+.1~813,813,AA,Market,8,30,500g Original Muesli,12,South,19194,ST,3.73,71584.76,EUR
+.1~814,814,AA,Market,8,30,500g Original Muesli,12,West,17496,ST,4.16,72301.12,EUR
+.1~815,815,AA,Market,8,30,500g Raisin Muesli,12,North,7069,ST,4.19,30310.51,EUR
+.1~816,816,AA,Market,8,30,500g Raisin Muesli,12,South,58120,ST,3.77,219189.22,EUR
+.1~817,817,AA,Market,8,30,500g Raisin Muesli,12,West,48039,ST,3.79,182067.81,EUR
+.1~818,818,AA,Market,8,30,500g Strawberry Muesli,12,North,10566,ST,5.0,52830.0,EUR
+.1~819,819,AA,Market,8,30,500g Strawberry Muesli,12,South,7283,ST,5.0,36415.0,EUR
+.1~820,820,AA,Market,8,30,500g Strawberry Muesli,12,West,12704,ST,5.12,64227.5,EUR
+.1~821,821,AA,Market,8,31,1kg Raisin Muesli,12,North,14256,ST,5.01,74497.44,EUR
+.1~822,822,AA,Market,8,31,1kg Raisin Muesli,12,South,60280,ST,4.67,273052.84,EUR
+.1~823,823,AA,Market,8,31,1kg Strawberry Muesli,12,North,3115,ST,5.05,15730.75,EUR
+.1~824,824,AA,Market,8,31,1kg Strawberry Muesli,12,South,7599,ST,5.05,38374.95,EUR
+.1~825,825,AA,Market,8,31,500g Blueberry Muesli,12,North,7125,ST,4.66,33202.5,EUR
+.1~826,826,AA,Market,8,31,500g Blueberry Muesli,12,South,8807,ST,4.66,41040.62,EUR
+.1~827,827,AA,Market,8,31,500g Mixed Fruit Muesli,12,North,12156,ST,4.64,55972.38,EUR
+.1~828,828,AA,Market,8,31,500g Mixed Fruit Muesli,12,South,12750,ST,4.46,56865.0,EUR
+.1~829,829,AA,Market,8,31,500g Mixed Fruit Muesli,12,West,22911,ST,4.91,111094.44,EUR
+.1~830,830,AA,Market,8,31,500g Nut Muesli,12,North,25015,ST,3.96,98131.2,EUR
+.1~831,831,AA,Market,8,31,500g Nut Muesli,12,South,8755,ST,4.35,37691.0,EUR
+.1~832,832,AA,Market,8,31,500g Nut Muesli,12,West,18587,ST,5.1,94788.0,EUR
+.1~833,833,AA,Market,8,31,500g Original Muesli,12,North,3602,ST,4.6,16569.2,EUR
+.1~834,834,AA,Market,8,31,500g Original Muesli,12,South,10012,ST,3.76,37645.12,EUR
+.1~835,835,AA,Market,8,31,500g Original Muesli,12,West,17708,ST,4.17,72970.52,EUR
+.1~836,836,AA,Market,8,31,500g Raisin Muesli,12,North,39840,ST,3.79,150993.6,EUR
+.1~837,837,AA,Market,8,31,500g Raisin Muesli,12,South,18611,ST,3.96,73130.74,EUR
+.1~838,838,AA,Market,8,31,500g Raisin Muesli,12,West,58334,ST,3.89,227022.88,EUR
+.1~839,839,AA,Market,8,31,500g Strawberry Muesli,12,South,16000,ST,4.19,67040.0,EUR
+.1~840,840,AA,Market,8,32,1kg Nut Muesli,12,South,21282,ST,6.0,127692.0,EUR
+.1~841,841,AA,Market,8,32,1kg Original Muesli,12,South,16000,ST,5.45,87200.0,EUR
+.1~842,842,AA,Market,8,32,1kg Raisin Muesli,12,North,1754,ST,5.0,8770.0,EUR
+.1~843,843,AA,Market,8,32,1kg Raisin Muesli,12,South,14250,ST,5.17,73714.68,EUR
+.1~844,844,AA,Market,8,32,1kg Strawberry Muesli,12,North,13192,ST,6.76,89177.92,EUR
+.1~845,845,AA,Market,8,32,1kg Strawberry Muesli,12,South,16227,ST,6.76,109694.52,EUR
+.1~846,846,AA,Market,8,32,1kg Strawberry Muesli,12,West,2581,ST,6.76,17447.56,EUR
+.1~847,847,AA,Market,8,32,500g Blueberry Muesli,12,North,8382,ST,4.25,35623.5,EUR
+.1~848,848,AA,Market,8,32,500g Blueberry Muesli,12,South,12949,ST,4.31,54385.85,EUR
+.1~849,849,AA,Market,8,32,500g Blueberry Muesli,12,West,9799,ST,4.19,41041.03,EUR
+.1~850,850,AA,Market,8,32,500g Mixed Fruit Muesli,12,North,2133,ST,4.46,9513.18,EUR
+.1~851,851,AA,Market,8,32,500g Nut Muesli,12,North,31400,ST,4.25,130088.7,EUR
+.1~852,852,AA,Market,8,32,500g Nut Muesli,12,South,23757,ST,4.13,96959.3,EUR
+.1~853,853,AA,Market,8,32,500g Nut Muesli,12,West,15287,ST,5.0,76435.0,EUR
+.1~854,854,AA,Market,8,32,500g Original Muesli,12,South,1379,ST,3.76,5185.04,EUR
+.1~855,855,AA,Market,8,32,500g Original Muesli,12,West,20128,ST,3.72,74876.16,EUR
+.1~856,856,AA,Market,8,32,500g Raisin Muesli,12,North,14937,ST,3.73,55692.24,EUR
+.1~857,857,AA,Market,8,32,500g Raisin Muesli,12,South,33692,ST,3.73,125800.96,EUR
+.1~858,858,AA,Market,8,32,500g Raisin Muesli,12,West,68706,ST,3.89,266089.23,EUR
+.1~859,859,AA,Market,8,32,500g Strawberry Muesli,12,North,10616,ST,3.9,41402.4,EUR
+.1~860,860,AA,Market,9,33,1kg Blueberry Muesli,12,North,33712,ST,5.73,188984.67,EUR
+.1~861,861,AA,Market,9,33,1kg Blueberry Muesli,12,South,16496,ST,6.03,98873.47,EUR
+.1~862,862,AA,Market,9,33,1kg Blueberry Muesli,12,West,11243,ST,5.41,60555.0,EUR
+.1~863,863,AA,Market,9,33,1kg Mixed Fruit Muesli,12,South,5260,ST,5.45,28667.0,EUR
+.1~864,864,AA,Market,9,33,1kg Nut Muesli,12,North,38054,ST,5.27,195708.37,EUR
+.1~865,865,AA,Market,9,33,1kg Nut Muesli,12,South,64754,ST,4.71,304918.23,EUR
+.1~866,866,AA,Market,9,33,1kg Nut Muesli,12,West,50256,ST,4.9,243896.46,EUR
+.1~867,867,AA,Market,9,33,1kg Raisin Muesli,12,North,15675,ST,5.0,78375.0,EUR
+.1~868,868,AA,Market,9,33,1kg Raisin Muesli,12,South,8261,ST,5.0,41305.0,EUR
+.1~869,869,AA,Market,9,33,1kg Raisin Muesli,12,West,2776,ST,5.0,13880.0,EUR
+.1~870,870,AA,Market,9,33,1kg Strawberry Muesli,12,North,16000,ST,5.0,80000.0,EUR
+.1~871,871,AA,Market,9,33,1kg Strawberry Muesli,12,South,10620,ST,5.0,53100.0,EUR
+.1~872,872,AA,Market,9,33,500g Blueberry Muesli,12,West,938,ST,4.25,3986.5,EUR
+.1~873,873,AA,Market,9,33,500g Nut Muesli,12,North,34288,ST,4.61,153085.5,EUR
+.1~874,874,AA,Market,9,33,500g Nut Muesli,12,South,25190,ST,4.52,115175.8,EUR
+.1~875,875,AA,Market,9,33,500g Nut Muesli,12,West,6417,ST,4.5,29233.0,EUR
+.1~876,876,AA,Market,9,33,500g Original Muesli,12,North,13737,ST,4.6,63190.2,EUR
+.1~877,877,AA,Market,9,33,500g Original Muesli,12,West,4477,ST,4.6,20594.2,EUR
+.1~878,878,AA,Market,9,33,500g Raisin Muesli,12,North,12043,ST,4.92,56515.06,EUR
+.1~879,879,AA,Market,9,33,500g Raisin Muesli,12,South,28008,ST,4.05,112102.16,EUR
+.1~880,880,AA,Market,9,33,500g Raisin Muesli,12,West,46118,ST,4.14,191356.23,EUR
+.1~881,881,AA,Market,9,33,500g Strawberry Muesli,12,North,55,ST,5.0,275.0,EUR
+.1~882,882,AA,Market,9,33,500g Strawberry Muesli,12,South,21245,ST,3.9,82855.5,EUR
+.1~883,883,AA,Market,9,33,500g Strawberry Muesli,12,West,139,ST,3.9,542.1,EUR
+.1~884,884,AA,Market,9,34,1kg Blueberry Muesli,12,North,34190,ST,5.28,173934.5,EUR
+.1~885,885,AA,Market,9,34,1kg Blueberry Muesli,12,West,307,ST,4.96,1522.72,EUR
+.1~886,886,AA,Market,9,34,1kg Mixed Fruit Muesli,12,North,5603,ST,5.45,30536.35,EUR
+.1~887,887,AA,Market,9,34,1kg Mixed Fruit Muesli,12,South,21137,ST,5.45,115196.65,EUR
+.1~888,888,AA,Market,9,34,1kg Nut Muesli,12,North,37422,ST,4.85,180312.71,EUR
+.1~889,889,AA,Market,9,34,1kg Nut Muesli,12,South,56521,ST,4.73,266961.8,EUR
+.1~890,890,AA,Market,9,34,1kg Nut Muesli,12,West,3659,ST,4.61,16867.99,EUR
+.1~891,891,AA,Market,9,34,1kg Raisin Muesli,12,North,32152,ST,4.34,138250.1,EUR
+.1~892,892,AA,Market,9,34,1kg Raisin Muesli,12,South,17055,ST,4.47,75444.9,EUR
+.1~893,893,AA,Market,9,34,1kg Raisin Muesli,12,West,4077,ST,4.65,19125.0,EUR
+.1~894,894,AA,Market,9,34,1kg Strawberry Muesli,12,South,17628,ST,5.0,88140.0,EUR
+.1~895,895,AA,Market,9,34,1kg Strawberry Muesli,12,West,3752,ST,5.0,18760.0,EUR
+.1~896,896,AA,Market,9,34,500g Mixed Fruit Muesli,12,West,1485,ST,4.5,6682.5,EUR
+.1~897,897,AA,Market,9,34,500g Nut Muesli,12,North,4558,ST,4.1,18687.8,EUR
+.1~898,898,AA,Market,9,34,500g Nut Muesli,12,South,14112,ST,4.1,57859.2,EUR
+.1~899,899,AA,Market,9,34,500g Nut Muesli,12,West,12247,ST,4.1,50212.7,EUR
+.1~900,900,AA,Market,9,34,500g Original Muesli,12,West,4470,ST,3.72,16628.4,EUR
+.1~901,901,AA,Market,9,34,500g Raisin Muesli,12,West,419,ST,3.8,1592.2,EUR
+.1~902,902,AA,Market,9,34,500g Strawberry Muesli,12,North,8516,ST,4.33,36938.96,EUR
+.1~903,903,AA,Market,9,34,500g Strawberry Muesli,12,South,10669,ST,4.66,49717.54,EUR
+.1~904,904,AA,Market,9,34,500g Strawberry Muesli,12,West,33293,ST,4.59,154886.66,EUR
+.1~905,905,AA,Market,9,35,1kg Blueberry Muesli,12,West,52,ST,5.57,289.64,EUR
+.1~906,906,AA,Market,9,35,1kg Nut Muesli,12,North,35266,ST,5.01,176771.76,EUR
+.1~907,907,AA,Market,9,35,1kg Nut Muesli,12,South,69571,ST,4.83,331282.84,EUR
+.1~908,908,AA,Market,9,35,1kg Nut Muesli,12,West,7211,ST,5.72,41809.4,EUR
+.1~909,909,AA,Market,9,35,1kg Raisin Muesli,12,North,18386,ST,5.0,91930.0,EUR
+.1~910,910,AA,Market,9,35,1kg Raisin Muesli,12,South,23713,ST,4.25,101765.0,EUR
+.1~911,911,AA,Market,9,35,1kg Raisin Muesli,12,West,617,ST,5.0,3085.0,EUR
+.1~912,912,AA,Market,9,35,1kg Strawberry Muesli,12,North,7564,ST,4.9,37063.6,EUR
+.1~913,913,AA,Market,9,35,1kg Strawberry Muesli,12,South,22923,ST,4.9,112322.7,EUR
+.1~914,914,AA,Market,9,35,1kg Strawberry Muesli,12,West,1513,ST,4.9,7413.7,EUR
+.1~915,915,AA,Market,9,35,500g Blueberry Muesli,12,North,4384,ST,4.25,18632.0,EUR
+.1~916,916,AA,Market,9,35,500g Blueberry Muesli,12,South,9715,ST,4.25,41288.75,EUR
+.1~917,917,AA,Market,9,35,500g Blueberry Muesli,12,West,901,ST,4.25,3829.25,EUR
+.1~918,918,AA,Market,9,35,500g Nut Muesli,12,West,1342,ST,3.77,5333.85,EUR
+.1~919,919,AA,Market,9,35,500g Original Muesli,12,North,19266,ST,4.09,76640.16,EUR
+.1~920,920,AA,Market,9,35,500g Original Muesli,12,South,4416,ST,3.75,16560.0,EUR
+.1~921,921,AA,Market,9,35,500g Original Muesli,12,West,13318,ST,3.75,49959.84,EUR
+.1~922,922,AA,Market,9,35,500g Raisin Muesli,12,North,20527,ST,3.74,77169.82,EUR
+.1~923,923,AA,Market,9,35,500g Raisin Muesli,12,South,16000,ST,3.7,59200.0,EUR
+.1~924,924,AA,Market,9,35,500g Raisin Muesli,12,West,16675,ST,3.78,63031.5,EUR
+.1~925,925,AA,Market,9,35,500g Strawberry Muesli,12,North,12233,ST,4.66,57005.78,EUR
+.1~926,926,AA,Market,9,35,500g Strawberry Muesli,12,South,11840,ST,4.0,47360.0,EUR
+.1~927,927,AA,Market,9,35,500g Strawberry Muesli,12,West,3841,ST,4.66,17899.06,EUR
+.1~928,928,AA,Market,9,36,1kg Nut Muesli,12,North,15311,ST,4.52,69257.55,EUR
+.1~929,929,AA,Market,9,36,1kg Nut Muesli,12,South,90684,ST,4.59,416452.3,EUR
+.1~930,930,AA,Market,9,36,1kg Nut Muesli,12,West,615,ST,4.61,2835.15,EUR
+.1~931,931,AA,Market,9,36,1kg Original Muesli,12,North,1281,ST,4.35,5572.35,EUR
+.1~932,932,AA,Market,9,36,1kg Original Muesli,12,West,16000,ST,4.35,69600.0,EUR
+.1~933,933,AA,Market,9,36,500g Nut Muesli,12,North,39785,ST,4.35,170911.3,EUR
+.1~934,934,AA,Market,9,36,500g Nut Muesli,12,South,10451,ST,3.7,38668.7,EUR
+.1~935,935,AA,Market,9,36,500g Nut Muesli,12,West,13764,ST,5.0,68820.0,EUR
+.1~936,936,AA,Market,9,36,500g Original Muesli,12,North,10590,ST,3.76,39818.4,EUR
+.1~937,937,AA,Market,9,36,500g Original Muesli,12,West,9250,ST,4.18,40575.16,EUR
+.1~938,938,AA,Market,9,36,500g Raisin Muesli,12,North,4773,ST,3.78,18041.94,EUR
+.1~939,939,AA,Market,9,36,500g Raisin Muesli,12,South,42014,ST,3.75,157955.16,EUR
+.1~940,940,AA,Market,9,36,500g Raisin Muesli,12,West,17267,ST,3.78,65269.26,EUR
+.1~941,941,AA,Market,9,36,500g Strawberry Muesli,12,North,7421,ST,5.0,37105.0,EUR
+.1~942,942,AA,Market,9,36,500g Strawberry Muesli,12,South,6615,ST,5.0,33075.0,EUR
+.1~943,943,AA,Market,9,36,500g Strawberry Muesli,12,West,1964,ST,5.0,9820.0,EUR
+.1~944,944,AA,Market,10,37,1kg Blueberry Muesli,12,North,52320,ST,5.26,275203.2,EUR
+.1~945,945,AA,Market,10,37,1kg Blueberry Muesli,12,South,54342,ST,5.08,276238.92,EUR
+.1~946,946,AA,Market,10,37,1kg Mixed Fruit Muesli,12,South,22823,ST,5.65,128949.95,EUR
+.1~947,947,AA,Market,10,37,1kg Mixed Fruit Muesli,12,West,9177,ST,5.65,51850.05,EUR
+.1~948,948,AA,Market,10,37,1kg Nut Muesli,12,North,1137,ST,4.55,5116.94,EUR
+.1~949,949,AA,Market,10,37,1kg Nut Muesli,12,South,4257,ST,4.5,19156.5,EUR
+.1~950,950,AA,Market,10,37,1kg Original Muesli,12,North,14719,ST,4.35,64027.65,EUR
+.1~951,951,AA,Market,10,37,1kg Strawberry Muesli,12,North,15824,ST,4.9,77537.6,EUR
+.1~952,952,AA,Market,10,37,1kg Strawberry Muesli,12,South,16118,ST,4.9,78978.2,EUR
+.1~953,953,AA,Market,10,37,500g Blueberry Muesli,12,North,5078,ST,4.25,21581.5,EUR
+.1~954,954,AA,Market,10,37,500g Blueberry Muesli,12,South,20221,ST,4.49,90280.33,EUR
+.1~955,955,AA,Market,10,37,500g Blueberry Muesli,12,West,1289,ST,4.25,5478.25,EUR
+.1~956,956,AA,Market,10,37,500g Nut Muesli,12,North,24354,ST,4.02,97874.1,EUR
+.1~957,957,AA,Market,10,37,500g Nut Muesli,12,West,39646,ST,4.03,159725.9,EUR
+.1~958,958,AA,Market,10,37,500g Original Muesli,12,West,3195,ST,5.5,17572.5,EUR
+.1~959,959,AA,Market,10,37,500g Raisin Muesli,12,North,758,ST,3.78,2865.24,EUR
+.1~960,960,AA,Market,10,37,500g Raisin Muesli,12,South,9986,ST,3.78,37747.08,EUR
+.1~961,961,AA,Market,10,37,500g Strawberry Muesli,12,South,13468,ST,4.0,53872.0,EUR
+.1~962,962,AA,Market,10,37,500g Strawberry Muesli,12,West,2530,ST,4.0,10120.0,EUR
+.1~963,963,AA,Market,10,38,1kg Blueberry Muesli,12,North,12066,ST,5.26,63467.16,EUR
+.1~964,964,AA,Market,10,38,1kg Blueberry Muesli,12,South,67934,ST,5.26,357332.84,EUR
+.1~965,965,AA,Market,10,38,1kg Nut Muesli,12,North,2729,ST,4.5,12280.5,EUR
+.1~966,966,AA,Market,10,38,1kg Nut Muesli,12,South,13271,ST,4.5,59719.5,EUR
+.1~967,967,AA,Market,10,38,1kg Original Muesli,12,West,14,ST,4.55,63.7,EUR
+.1~968,968,AA,Market,10,38,1kg Raisin Muesli,12,North,2139,ST,3.95,8449.05,EUR
+.1~969,969,AA,Market,10,38,1kg Raisin Muesli,12,South,29042,ST,3.95,114715.9,EUR
+.1~970,970,AA,Market,10,38,1kg Raisin Muesli,12,West,819,ST,3.95,3235.05,EUR
+.1~971,971,AA,Market,10,38,1kg Strawberry Muesli,12,North,58,ST,4.9,284.2,EUR
+.1~972,972,AA,Market,10,38,500g Blueberry Muesli,12,North,4304,ST,4.66,20056.64,EUR
+.1~973,973,AA,Market,10,38,500g Blueberry Muesli,12,South,13134,ST,4.66,61204.44,EUR
+.1~974,974,AA,Market,10,38,500g Blueberry Muesli,12,West,3974,ST,4.66,18518.84,EUR
+.1~975,975,AA,Market,10,38,500g Mixed Fruit Muesli,12,West,15996,ST,4.5,71982.0,EUR
+.1~976,976,AA,Market,10,38,500g Original Muesli,12,North,5330,ST,3.75,19987.5,EUR
+.1~977,977,AA,Market,10,38,500g Original Muesli,12,West,10670,ST,3.75,40012.5,EUR
+.1~978,978,AA,Market,10,38,500g Raisin Muesli,12,North,9971,ST,3.8,37889.8,EUR
+.1~979,979,AA,Market,10,38,500g Raisin Muesli,12,South,24981,ST,3.74,93346.8,EUR
+.1~980,980,AA,Market,10,38,500g Raisin Muesli,12,West,12988,ST,3.78,49341.4,EUR
+.1~981,981,AA,Market,10,38,500g Strawberry Muesli,12,North,34881,ST,4.66,162545.46,EUR
+.1~982,982,AA,Market,10,38,500g Strawberry Muesli,12,South,13119,ST,4.66,61134.54,EUR
+.1~983,983,AA,Market,10,38,500g Strawberry Muesli,12,West,2,ST,4.0,8.0,EUR
+.1~984,984,AA,Market,10,39,1kg Blueberry Muesli,12,North,35003,ST,5.25,184062.5,EUR
+.1~985,985,AA,Market,10,39,1kg Blueberry Muesli,12,South,76309,ST,5.2,396646.74,EUR
+.1~986,986,AA,Market,10,39,1kg Blueberry Muesli,12,West,688,ST,5.05,3450.76,EUR
+.1~987,987,AA,Market,10,39,1kg Mixed Fruit Muesli,12,North,10748,ST,5.45,58576.6,EUR
+.1~988,988,AA,Market,10,39,1kg Mixed Fruit Muesli,12,South,5252,ST,5.45,28623.4,EUR
+.1~989,989,AA,Market,10,39,1kg Nut Muesli,12,North,16000,ST,5.8,92800.0,EUR
+.1~990,990,AA,Market,10,39,1kg Original Muesli,12,North,16000,ST,4.25,68000.0,EUR
+.1~991,991,AA,Market,10,39,1kg Original Muesli,12,South,9508,ST,4.25,40409.0,EUR
+.1~992,992,AA,Market,10,39,1kg Original Muesli,12,West,6492,ST,4.25,27591.0,EUR
+.1~993,993,AA,Market,10,39,1kg Raisin Muesli,12,North,15564,ST,4.99,77656.04,EUR
+.1~994,994,AA,Market,10,39,1kg Raisin Muesli,12,South,3294,ST,5.0,16470.0,EUR
+.1~995,995,AA,Market,10,39,1kg Raisin Muesli,12,West,7802,ST,4.98,38853.96,EUR
+.1~996,996,AA,Market,10,39,1kg Strawberry Muesli,12,North,10297,ST,5.4,55603.8,EUR
+.1~997,997,AA,Market,10,39,1kg Strawberry Muesli,12,South,7251,ST,4.9,35529.9,EUR
+.1~998,998,AA,Market,10,39,1kg Strawberry Muesli,12,West,9050,ST,5.23,47193.5,EUR
+.1~999,999,AA,Market,10,39,500g Mixed Fruit Muesli,12,North,4,ST,4.5,18.0,EUR
+.1~1000,1000,AA,Market,10,39,500g Original Muesli,12,South,5394,ST,3.6,19418.4,EUR
+.1~1001,1001,AA,Market,10,39,500g Original Muesli,12,West,17377,ST,4.36,75422.1,EUR
+.1~1002,1002,AA,Market,10,39,500g Raisin Muesli,12,South,60,ST,3.7,222.0,EUR
+.1~1003,1003,AA,Market,10,39,500g Strawberry Muesli,12,North,969,ST,3.9,3779.1,EUR
+.1~1004,1004,AA,Market,10,39,500g Strawberry Muesli,12,South,15031,ST,3.9,58620.9,EUR
+.1~1005,1005,AA,Market,10,40,1kg Blueberry Muesli,12,North,27501,ST,5.26,144655.26,EUR
+.1~1006,1006,AA,Market,10,40,1kg Blueberry Muesli,12,South,18732,ST,5.26,98530.32,EUR
+.1~1007,1007,AA,Market,10,40,1kg Blueberry Muesli,12,West,1767,ST,5.26,9294.42,EUR
+.1~1008,1008,AA,Market,10,40,1kg Original Muesli,12,North,13086,ST,4.25,55615.5,EUR
+.1~1009,1009,AA,Market,10,40,1kg Original Muesli,12,West,2914,ST,4.25,12384.5,EUR
+.1~1010,1010,AA,Market,10,40,1kg Raisin Muesli,12,North,10677,ST,4.21,46501.2,EUR
+.1~1011,1011,AA,Market,10,40,1kg Raisin Muesli,12,South,26151,ST,4.47,115305.3,EUR
+.1~1012,1012,AA,Market,10,40,1kg Raisin Muesli,12,West,5782,ST,5.0,28910.0,EUR
+.1~1013,1013,AA,Market,10,40,1kg Strawberry Muesli,12,North,6304,ST,4.9,30889.6,EUR
+.1~1014,1014,AA,Market,10,40,1kg Strawberry Muesli,12,South,15092,ST,4.9,73950.8,EUR
+.1~1015,1015,AA,Market,10,40,1kg Strawberry Muesli,12,West,6,ST,5.4,32.4,EUR
+.1~1016,1016,AA,Market,10,40,500g Blueberry Muesli,12,South,11286,ST,4.66,52592.76,EUR
+.1~1017,1017,AA,Market,10,40,500g Blueberry Muesli,12,West,4714,ST,4.66,21967.24,EUR
+.1~1018,1018,AA,Market,10,40,500g Nut Muesli,12,South,13934,ST,4.0,55736.0,EUR
+.1~1019,1019,AA,Market,10,40,500g Nut Muesli,12,West,2066,ST,4.0,8264.0,EUR
+.1~1020,1020,AA,Market,10,40,500g Strawberry Muesli,12,South,3749,ST,4.66,17470.34,EUR
+.1~1021,1021,AA,Market,10,40,500g Strawberry Muesli,12,West,1501,ST,4.66,6994.66,EUR

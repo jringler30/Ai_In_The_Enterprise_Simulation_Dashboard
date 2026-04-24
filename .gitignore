@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Temp files
+*.html
+~$*
+
+# Assignment folders (contain credentials)
+Assignment 1/
+Assignment 2/
+Assignment 3/
+
+# Other project files not needed for dashboard
+*.pdf
+*.docx
+*.png
+*.zip
+*.json
+response_*.json
