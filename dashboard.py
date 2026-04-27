@@ -4,6 +4,10 @@ import plotly.express as px
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 import os
+from groq import Groq
+
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
+groq_client = Groq(api_key=GROQ_API_KEY)
 
 st.set_page_config(
     page_title="Muesli Market Analytics Dashboard",
@@ -108,12 +112,13 @@ k5.metric("Units Sold", f"{sales['QUANTITY'].sum():,.0f}")
 st.divider()
 
 # ── Tab layout ───────────────────────────────────────────────────────────────
-tab1, tab2, tab3, tab4, tab5 = st.tabs([
+tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
     "📈 Sales Performance",
     "💰 Pricing & Market",
     "📢 Marketing",
     "📦 Inventory",
     "🏆 Profitability",
+    "🤖 AI Assistant",
 ])
 
 # ════════════════════════════════════════════════════════════════════════════
@@ -480,3 +485,73 @@ with tab5:
         aspect="auto",
     )
     st.plotly_chart(fig18, use_container_width=True)
+
+# ════════════════════════════════════════════════════════════════════════════
+# TAB 6 — AI Assistant
+# ════════════════════════════════════════════════════════════════════════════
+with tab6:
+    st.subheader("AI Business Assistant")
+    st.caption("Powered by Llama 3.3 70B via Groq · Ask anything about your Muesli Market data")
+
+    if "chat_history" not in st.session_state:
+        st.session_state.chat_history = []
+
+    # Build a concise data snapshot for the system prompt
+    top_product = (
+        sales.groupby("MATERIAL_DESCRIPTION")["PROFIT"].sum().idxmax()
+        if not sales.empty else "N/A"
+    )
+    total_revenue = sales["NET_VALUE"].sum()
+    total_profit = sales["PROFIT"].sum()
+    avg_margin = sales["MARGIN_PCT"].mean()
+    units_sold = sales["QUANTITY"].sum()
+    rounds_shown = sorted(sales["SIM_ROUND"].unique().tolist())
+    regions_shown = sorted(sales["AREA"].unique().tolist())
+
+    system_prompt = f"""You are a helpful business analyst assistant for the Muesli Market SAP simulation project.
+You have access to the following current dashboard snapshot (filtered view):
+
+- Simulation rounds shown: {rounds_shown}
+- Regions shown: {regions_shown}
+- Total Revenue: €{total_revenue:,.0f}
+- Total Profit: €{total_profit:,.0f}
+- Average Margin: {avg_margin:.1f}%
+- Units Sold: {units_sold:,.0f}
+- Top profitable product: {top_product}
+
+Products in simulation: 500g Nut Muesli, 500g Blueberry Muesli, 500g Raisin Muesli, 500g Strawberry Muesli,
+1kg Nut Muesli, 1kg Blueberry Muesli, 1kg Raisin Muesli, 1kg Strawberry Muesli.
+
+Answer questions about business performance, pricing strategy, inventory, marketing, and profitability.
+Keep answers concise and business-focused. When relevant, reference the data snapshot above."""
+
+    # Render chat history
+    for msg in st.session_state.chat_history:
+        with st.chat_message(msg["role"]):
+            st.markdown(msg["content"])
+
+    user_input = st.chat_input("Ask about sales, pricing, inventory, profitability...")
+
+    if user_input:
+        st.session_state.chat_history.append({"role": "user", "content": user_input})
+        with st.chat_message("user"):
+            st.markdown(user_input)
+
+        with st.chat_message("assistant"):
+            with st.spinner("Thinking..."):
+                messages = [{"role": "system", "content": system_prompt}] + st.session_state.chat_history
+                response = groq_client.chat.completions.create(
+                    model="llama-3.3-70b-versatile",
+                    messages=messages,
+                    temperature=0.7,
+                    max_tokens=1024,
+                )
+                reply = response.choices[0].message.content
+            st.markdown(reply)
+
+        st.session_state.chat_history.append({"role": "assistant", "content": reply})
+
+    if st.session_state.chat_history:
+        if st.button("Clear chat", key="clear_chat"):
+            st.session_state.chat_history = []
+            st.rerun()
